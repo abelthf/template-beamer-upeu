@@ -1,0 +1,183 @@
+% 11) Sección
+\UPEUSectionFrame[images/explica.png]{EXPLICA}
+
+% 12) Contenido: Explica
+\UPEUTopicWithRightImageFrame{Nombre del tema}{%
+\UPEUGreyBullet{Explicar los conceptos clave utilizando esquemas, gráficos y diapositivas claras \cite{beamer2021user}.}
+\UPEUGreyBullet{Fomentar la indagación activa, alentando el diálogo y el pensamiento crítico.}
+\UPEUGreyBullet{Facilitar la vinculación del contenido académico con la realidad profesional de los estudiantes.}
+\UPEUGreyBullet{Evitar sobrecargar las diapositivas con texto; priorizar recursos visuales que faciliten la comprensión.}
+\UPEUGreyBullet{Permitir que los estudiantes construyan nuevos significados a partir de sus conocimientos previos.}
+\vspace{0.2cm}
+Esta sección debe de contener como \textbf{máximo 20 a 30 diapositivas considerando las horas del desarrollo de clase.}\par
+\vspace{0.4cm}
+{\color{black}\textbf{*(Esta información es referencial para el diseño del tema)}}
+}{assets/extracted/x65.jpeg}
+
+% 13) Contenido: Tablas
+\UPEUInstructionFrame{Tablas}{%
+Las tablas permiten organizar y presentar información de manera estructurada, facilitando la comparación de datos y el análisis de resultados.\par
+\vspace{0.25cm}
+\begin{center}
+\begin{tabular}{|l|c|l|}
+  \hline
+  \rowcolor{UPEUNightBlue}
+  \color{white}\textbf{Algoritmo} & \color{white}\textbf{Complejidad} & \color{white}\textbf{Aplicación} \\
+  \hline
+  \rowcolor{UPEULightBlue!30}
+  Búsqueda Lineal & O(n) & Búsqueda simple \\
+  \hline
+  Búsqueda Binaria & O(log n) & Arrays ordenados \\
+  \hline
+  \rowcolor{UPEULightBlue!30}
+  Ordenamiento Rápido & O(n log n) & Ordenamiento general \\
+  \hline
+  Algoritmo de Dijkstra & O(V²) & Camino más corto \\
+  \hline
+  \rowcolor{UPEULightBlue!30}
+  Árbol de Decisión & O(log n) & Clasificación \\
+  \hline
+\end{tabular}
+\vspace{0.15cm}
+
+{\small\textit{Tabla 1: Comparación de complejidad algorítmica en estructuras de datos}}
+\end{center}
+}
+
+% 14) Indicaciones para diseño
+\UPEUInstructionFrame{INDICACIONES PARA DISEÑO}{%
+\begin{itemize}
+  \item Texto de título: Montserrat– tamaño 36 – azul noche
+  \item Subtítulos: Avenir Next LT Pro– tamaño 20 – amarillo dorado
+  \item Texto de contenido: Avenir Next LT Pro– tamaño 18 – color negro
+\end{itemize}
+\vspace{0.2cm}
+\textit{*Los tamaños son referenciales, pueden varían según vea pertinente el docente}\par
+\vspace{0.35cm}
+\textbf{Colores y sus códigos:}\par
+\vspace{0.15cm}
+\colorbox{UPEUGoldA}{\makebox[1.2cm][c]{\phantom{X}}} \texttt{\#FACF70}\par
+\vspace{0.1cm}
+\colorbox{UPEUGoldB}{\makebox[1.2cm][c]{\phantom{X}}} \texttt{\#FEC000}\par
+\vspace{0.1cm}
+\colorbox{UPEULightBlue}{\makebox[1.2cm][c]{\phantom{X}}} \texttt{\#00A2E4}\par
+\vspace{0.1cm}
+\colorbox{UPEUNightBlue}{\makebox[1.2cm][c]{\phantom{X}}} \texttt{\#003567}\par
+\vspace{0.35cm}
+Todas las imágenes deben ser referenciadas de la siguiente manera:\par
+\textit{Imagen extraída de: Unesco}\par
+Debe ser en texto tamaño 12 y cursiva\par
+}
+
+% 15) Nueva diapositiva
+\UPEUSilaboFrame{USANDO COLORES}{%
+\begin{itemize}
+  \item \textbf{Color primario:} \colorbox{UPEUNightBlue}{\makebox[1cm][c]{\phantom{X}}} \texttt{\#003567 (UPEUNightBlue);}
+  \item \textbf{Colores de contraste:} \colorbox{UPEULightBlue}{\makebox[1cm][c]{\phantom{X}}} \texttt{\#00A2E4 (UPEULightBlue),} \colorbox{UPEUGoldB}{\makebox[1cm][c]{\phantom{X}}} \texttt{\#FEC000 (UPEUGoldB),} \colorbox{black}{\makebox[1cm][c]{\phantom{X}}} \texttt{Negro (texto);}
+  \item \textbf{Colores adicionales:} \colorbox{UPEUGoldA}{\makebox[1cm][c]{\phantom{X}}} \texttt{\#FACF70 (UPEUGoldA).}
+\end{itemize}
+}
+
+% 16) Blocks
+\UPEUSilaboFrame{Blocks}{%
+\begin{block}{Bloque estándar}
+Los bloques permiten organizar el contenido de forma visual y estructurada en las presentaciones.
+\end{block}
+\vspace{0.3cm}
+\begin{alertblock}{Bloque de alerta}
+Use este tipo de bloque para resaltar información importante o advertencias.
+\end{alertblock}
+\vspace{0.3cm}
+\begin{exampleblock}{Bloque de ejemplo}
+Ideal para mostrar ejemplos prácticos o casos de estudio.
+\end{exampleblock}
+\vspace{0.2cm}
+\begin{itemize}
+  \item Los bloques se adaptan automáticamente a los colores corporativos de UPEU
+\end{itemize}
+}
+% 17) Enumeración y Superposiciones
+\UPEUSilaboFrame{Enumerate \& Overlays}{%
+\setbeamercovered{transparent=40}
+\vspace{0.3cm}
+\noindent\textbf{Un ejemplo de enumeración}
+\begin{enumerate}
+  \item<1-> Primer item
+  \item<2-> Segundo item
+  \item<3-> Tercer item
+\end{enumerate}
+\vspace{0.8cm}
+\noindent\textbf{Un ejemplo de lista con viñetas}
+\begin{itemize}
+  \item<1-> Primer item
+  \item<2-> Segundo item
+  \item<3-> Tercer item
+\end{itemize}
+}
+% 18) Fórmulas matemáticas
+\UPEUSilaboFrame{FÓRMULAS MATEMÁTICAS}{%
+\vspace{0.5cm}
+\textbf{Entropía de Shannon (Teoría de la Información)}
+\vspace{0.3cm}
+\begin{center}
+$$H(X) = -\sum_{i=1}^{n} p(x_i) \log_2 p(x_i)$$
+\end{center}
+\vspace{0.5cm}
+\textbf{Función Sigmoide (Redes Neuronales)}
+\vspace{0.3cm}
+\begin{center}
+$$\sigma(x) = \frac{1}{1 + e^{-x}}$$
+\end{center}
+\vspace{0.5cm}
+\textbf{Complejidad Algorítmica}
+\vspace{0.3cm}
+\begin{center}
+$$T(n) = O(n \log n)$$
+\end{center}
+}
+
+% 19) Gráficos
+\UPEUSilaboFrame{Gráficos}{%
+\vspace{0.3cm}
+\textbf{Métricas de Entrenamiento - Red Neuronal}
+\vspace{0.3cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\begin{axis}[
+    width=15cm,
+    height=9cm,
+    title={Grafico 1: Curvas de aprendiaje - Entrenamiento vs Validación},
+    xlabel={Época},
+    ylabel={Precisión (\%)},
+    xmin=0, xmax=10,
+    ymin=0, ymax=100,
+    xtick={0,2,4,6,8,10},
+    ytick={0,20,40,60,80,100},
+    legend pos=south east,
+    grid=major,
+    grid style={dashed,gray!30},
+]
+% Accuracy curve
+\addplot[
+    color=UPEULightBlue,
+    mark=*,
+    thick,
+    ]
+    coordinates {
+    (0,60)(1,72)(2,78)(3,83)(4,86)(5,89)(6,91)(7,92.5)(8,93.5)(9,94)(10,94.5)
+    };
+\addlegendentry{Precisión Entrenamiento}
+% Validation accuracy
+\addplot[
+    color=UPEUGoldB,
+    mark=square*,
+    thick,
+    ]
+    coordinates {
+    (0,58)(1,70)(2,75)(3,79)(4,82)(5,84)(6,85.5)(7,86)(8,86.5)(9,86.8)(10,87)
+    };
+\addlegendentry{Precisión Validación}
+\end{axis}
+\end{tikzpicture}
+\end{center}
+}

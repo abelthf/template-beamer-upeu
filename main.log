@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2025.10.19)  18 FEB 2026 07:32
+This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2025.10.19)  18 FEB 2026 16:49
  restricted system commands enabled.
 **main.tex
 (./main.tex
@@ -1213,32 +1213,205 @@ Package biblatex Info: ... and expl3
 (/usr/local/texlive/2025/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty
 Package: blx-case-expl3 2024/03/21 v3.20 expl3 case changing code for biblatex
 ))
-\@quotelevel=\count492
-\@quotereset=\count493
+(/usr/local/texlive/2025/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count492
+\lst@gtempboxa=\box85
+\lst@token=\toks51
+\lst@length=\count493
+\lst@currlwidth=\dimen312
+\lst@column=\count494
+\lst@pos=\count495
+\lst@lostspace=\dimen313
+\lst@width=\dimen314
+\lst@newlines=\count496
+\lst@lineno=\count497
+\lst@maxwidth=\dimen315
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstpatch.sty
+File: lstpatch.sty 2024/09/23 1.10c (Carsten Heinz)
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2024/09/23 1.10c (Carsten Heinz)
+\c@lstnumber=\count498
+\lst@skipnumbers=\count499
+\lst@framebox=\box86
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2024/09/23 1.10c listings configuration
+))
+Package: listings 2024/09/23 1.10c (Carsten Heinz)
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/pgfplots/pgfplots.sty
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.revision.tex)
+Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotscore.code.tex
+Package pgfplots info on input line 124: Initializing with LUA version Lua 5.3
+\pgfplots@luabackend@table=\catcodetable14
+\t@pgfplots@toka=\toks52
+\t@pgfplots@tokb=\toks53
+\t@pgfplots@tokc=\toks54
+\pgfplots@tmpa=\dimen316
+\c@pgfplots@coordindex=\count500
+\c@pgfplots@scanlineindex=\count501
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/sys/pgfplotssysgeneric
+.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/pgfplotslibrary.c
+ode.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplot
+soldpgfsupp_loader.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.cod
+e.tex)
+Package pgfplots: loading complementary utilities for your pgf version...
+\t@pgf@toka=\toks55
+\t@pgf@tokb=\toks56
+\t@pgf@tokc=\toks57
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplot
+soldpgfsupp_pgfutil-common-lists.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/luamath/pgflibrar
+yluamath.code.tex)
+Package pgfplots info on input line 290: luamath library shipped with pgf 3.1.1
+0 is up-to-date
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.code
+.tex
+Package pgfplots info on input line 82: Found new luatex: initializing lua comm
+ands instead of write18 (shell-escape)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplots
+liststructure.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplots
+liststructureext.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplots
+array.code.tex
+\c@pgfplotsarray@tmp=\count502
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplots
+matrix.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/numtable/pgfplotstable
+shared.code.tex
+\c@pgfplotstable@counta=\count503
+\t@pgfplotstable@a=\toks58
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplots
+deque.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.co
+de.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.da
+ta.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.verb
+.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/pgflibrarypgfplot
+s.surfshading.code.tex
+\c@pgfplotslibrarysurf@no=\count504
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplots
+.surfshading.pgfsys-luatex.def)))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotscolormap.
+code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotscolor.cod
+e.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsstackedplots.c
+ode.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsplothandlers.c
+ode.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplothandle
+r.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplotimage.
+code.tex)))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.scaling.code.
+tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotscoordprocessin
+g.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.errorbars.cod
+e.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.markers.code.
+tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsticks.code.tex
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.paths.code.te
+x)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarydecorations.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduledecoration
+s.code.tex
+\pgfdecoratedcompleteddistance=\dimen317
+\pgfdecoratedremainingdistance=\dimen318
+\pgfdecoratedinputsegmentcompleteddistance=\dimen319
+\pgfdecoratedinputsegmentremainingdistance=\dimen320
+\pgf@decorate@distancetomove=\dimen321
+\pgf@decorate@repeatstate=\count505
+\pgfdecorationsegmentamplitude=\dimen322
+\pgfdecorationsegmentlength=\dimen323
+)
+\tikz@lib@dec@box=\box87
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarydecorations.pathmorphing.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/decorations/pgfli
+brarydecorations.pathmorphing.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarydecorations.pathreplacing.code.tex
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/decorations/pgfli
+brarydecorations.pathreplacing.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/tikzlibrarypgfplo
+ts.contourlua.code.tex)
+\pgfplots@numplots=\count506
+\pgfplots@xmin@reg=\dimen324
+\pgfplots@xmax@reg=\dimen325
+\pgfplots@ymin@reg=\dimen326
+\pgfplots@ymax@reg=\dimen327
+\pgfplots@zmin@reg=\dimen328
+\pgfplots@zmax@reg=\dimen329
+)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibraryplotmarks.code.tex
+File: tikzlibraryplotmarks.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotmar
+ks.code.tex
+File: pgflibraryplotmarks.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty
+Package: fancyvrb 2024/01/20 4.5c verbatim text (tvz,hv)
+\FV@CodeLineNo=\count507
+\FV@InFile=\read4
+\FV@TabBox=\box88
+\c@FancyVerbLine=\count508
+\FV@StepNumber=\count509
+\FV@OutFile=\write6
+)
+\@quotelevel=\count510
+\@quotereset=\count511
 
 (./main.aux)
 \openout1 = main.aux
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 25.
-LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: luatex
@@ -1276,17 +1449,17 @@ LaTeX Font Info:    ... okay on input line 25.
 
 (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count494
-\scratchdimen=\dimen312
-\scratchbox=\box85
-\nofMPsegments=\count495
-\nofMParguments=\count496
-\everyMPshowfont=\toks51
-\MPscratchCnt=\count497
-\MPscratchDim=\dimen313
-\MPnumerator=\count498
-\makeMPintoPDFobject=\count499
-\everyMPtoPDFconversion=\toks52
+\scratchcounter=\count512
+\scratchdimen=\dimen330
+\scratchbox=\box89
+\nofMPsegments=\count513
+\nofMParguments=\count514
+\everyMPshowfont=\toks59
+\MPscratchCnt=\count515
+\MPscratchDim=\dimen331
+\MPnumerator=\count516
+\makeMPintoPDFobject=\count517
+\everyMPtoPDFconversion=\toks60
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
@@ -1296,65 +1469,65 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring OFF on input line 25.
+Package hyperref Info: Link coloring OFF on input line 73.
 
 (./main.out) (./main.out)
-\@outlinefile=\write6
+\@outlinefile=\write7
 
-\openout6 = main.out
+\openout7 = main.out
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 25.
+(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 73.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 25.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 73.
 \symnumbers=\mathgroup6
 \sympureletters=\mathgroup7
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmr/m/n on input line 25.
-LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 25.
+(Font)                  OT1/cmss/m/n --> TU/lmr/m/n on input line 73.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/Montserrat(0)/b/n on input line 25.
+(Font)                  OT1/cmr/bx/n --> TU/Montserrat(0)/b/n on input line 73.
 
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/Montserrat(0)/b/n on input line 25.
+(Font)                  OT1/cmr/bx/n --> TU/Montserrat(0)/b/n on input line 73.
 
-LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 25.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/Montserrat(0)/m/n on input line 25.
+(Font)                  OT1/cmss/m/n --> TU/Montserrat(0)/m/n on input line 73.
 
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/Montserrat(0)/m/n on input line 25
+(Font)                  OT1/cmss/bx/n --> TU/Montserrat(0)/m/n on input line 73
 .
-LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 25.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> TU/Montserrat(0)/m/it on input line 25
+(Font)                  OT1/cmr/m/it --> TU/Montserrat(0)/m/it on input line 73
 .
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> TU/Montserrat(0)/m/it on input line 2
-5.
-LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 25.
+(Font)                  OT1/cmr/bx/it --> TU/Montserrat(0)/m/it on input line 7
+3.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 25.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 25.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 73.
 LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
 (Font)                  TU/Montserrat(0)/m/n --> TU/Montserrat(0)/b/n on input 
-line 25.
+line 73.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
 (Font)                  TU/Montserrat(0)/m/it --> TU/Montserrat(0)/b/it on inpu
-t line 25.
+t line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
-(Font)                  OT1/cmss/b/n --> TU/lmr/b/n on input line 25.
+(Font)                  OT1/cmss/b/n --> TU/lmr/b/n on input line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
 (Font)                  TU/Montserrat(0)/b/n --> TU/Montserrat(0)/b/n on input 
-line 25.
+line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
 (Font)                  TU/Montserrat(0)/m/n --> TU/Montserrat(0)/b/n on input 
-line 25.
+line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 (Font)                  TU/Montserrat(0)/m/it --> TU/Montserrat(0)/b/it on inpu
-t line 25.
+t line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  TU/lmtt/m/n --> TU/lmtt/b/n on input line 25.
+(Font)                  TU/lmtt/m/n --> TU/lmtt/b/n on input line 73.
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/translator/translator-basic-dicti
 onary-English.dict
@@ -1387,61 +1560,61 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup8
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 25.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 25.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 25.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 25.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 25.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 25.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 25.
-LaTeX Font Info:    Redeclaring math accent \check on input line 25.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 25.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 25.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 25.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 25.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 25.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 73.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 73.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 73.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 73.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 73.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 73.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 73.
+LaTeX Font Info:    Redeclaring math accent \check on input line 73.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 73.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 73.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 73.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 73.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 73.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 25.
+(Font)              `operators' in the math version `normal' on input line 73.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmr/m/n on input line 25.
+(Font)                  OT1/cmss/m/n --> TU/lmr/m/n on input line 73.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 25.
+(Font)              `operators' in the math version `bold' on input line 73.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmss/b/n --> TU/lmr/m/n on input line 25.
+(Font)                  OT1/cmss/b/n --> TU/lmr/m/n on input line 73.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 25.
-LaTeX Font Info:    Redeclaring math alphabet \mathrm on input line 25.
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 73.
+LaTeX Font Info:    Redeclaring math alphabet \mathrm on input line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  TU/Montserrat(0)/m/it --> TU/lmr/m/it on input line 25.
+(Font)                  TU/Montserrat(0)/m/it --> TU/lmr/m/it on input line 73.
 
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  TU/Montserrat(0)/b/n --> TU/lmr/b/n on input line 25.
+(Font)                  TU/Montserrat(0)/b/n --> TU/lmr/b/n on input line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
 (Font)                  TU/Montserrat(0)/m/n --> TU/Montserrat(0)/m/n on input 
-line 25.
+line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  TU/lmtt/m/n --> TU/lmtt/m/n on input line 25.
+(Font)                  TU/lmtt/m/n --> TU/lmtt/m/n on input line 73.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 25.
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  TU/Montserrat(0)/b/it --> TU/lmr/b/it on input line 25.
+(Font)                  TU/Montserrat(0)/b/it --> TU/lmr/b/it on input line 73.
 
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
 (Font)                  TU/Montserrat(0)/b/n --> TU/Montserrat(0)/b/n on input 
-line 25.
+line 73.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  TU/lmtt/b/n --> TU/lmtt/b/n on input line 25.
+(Font)                  TU/lmtt/b/n --> TU/lmtt/b/n on input line 73.
 Package biblatex Info: Trying to load language 'spanish'...
 Package biblatex Info: ... file 'spanish.lbx' found.
 
@@ -1458,264 +1631,229 @@ Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'main.bbl' found.
 
 (./main.bbl)
-Package biblatex Info: Reference section=0 on input line 25.
-Package biblatex Info: Reference segment=0 on input line 25.
+Package biblatex Info: Reference section=0 on input line 73.
+Package biblatex Info: Reference segment=0 on input line 73.
+\c@lstlisting=\count518
+
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
 
 Package polyglossia Info: totalhyphenmin:'5'
 
- (./main.nav)
-LaTeX Font Info:    Trying to load font information for U+msa on input line 57.
+(./main.nav)
 
-
-(/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
-File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-)
-LaTeX Font Info:    Trying to load font information for U+msb on input line 57.
-
-
-(/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
-File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-
-[1
-
-{/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
-
-<assets/extracted/x21.jpeg, id=24, 1156.32pt x 650.43pt>
+<assets/extracted/x21.jpeg, id=13, 1156.32pt x 650.43pt>
 File: assets/extracted/x21.jpeg Graphic file (type jpg)
 <use assets/extracted/x21.jpeg>
-Package luatex.def Info: assets/extracted/x21.jpeg  used on input line 60.
+Package luatex.def Info: assets/extracted/x21.jpeg  used on input line 76.
 (luatex.def)             Requested size: 963.3624pt x 542.06006pt.
-<logonuevoupeu-blue.pdf, id=25, 127.41603pt x 30.12254pt>
-File: logonuevoupeu-blue.pdf Graphic file (type pdf)
-<use logonuevoupeu-blue.pdf>
-Package luatex.def Info: logonuevoupeu-blue.pdf  used on input line 60.
+<images/logonuevoupeu-blue.pdf, id=14, 127.41603pt x 30.12254pt>
+File: images/logonuevoupeu-blue.pdf Graphic file (type pdf)
+<use images/logonuevoupeu-blue.pdf>
+Package luatex.def Info: images/logonuevoupeu-blue.pdf  used on input line 76.
 (luatex.def)             Requested size: 180.68704pt x 42.71637pt.
+[1
+
+{/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}<./assets/
+extracted/x21.jpeg><./images/logonuevoupeu-blue.pdf>]
+(./seccion01_presentacion.tex
+
 [2
 
-<./assets/extracted/x21.jpeg><./logonuevoupeu-blue.pdf>]
+]
 
 [3
 
-]
+]) (./seccion02_indice.tex
 
 [4
 
-]
-
-[5
-
-]
-<images/meditacion_ife.png, id=59, 106.2369pt x 111.2958pt>
+]) (./seccion03_meditacion.tex
+<images/meditacion_ife.png, id=47, 106.2369pt x 111.2958pt>
 File: images/meditacion_ife.png Graphic file (type png)
 <use images/meditacion_ife.png>
-Package luatex.def Info: images/meditacion_ife.png  used on input line 89.
+Package luatex.def Info: images/meditacion_ife.png  used on input line 2.
 (luatex.def)             Requested size: 124.5706pt x 130.50255pt.
 
 
-[6
+[5
 
 <./images/meditacion_ife.png>]
 
-[7
+[6
 
-]
-<images/proposito_sesion.png, id=74, 105.2733pt x 111.2958pt>
+]) (./seccion04_proposito.tex
+<images/proposito_sesion.png, id=62, 105.2733pt x 111.2958pt>
 File: images/proposito_sesion.png Graphic file (type png)
 <use images/proposito_sesion.png>
-Package luatex.def Info: images/proposito_sesion.png  used on input line 110.
+Package luatex.def Info: images/proposito_sesion.png  used on input line 2.
 (luatex.def)             Requested size: 123.44073pt x 130.50255pt.
 
 
-[8
+[7
 
 <./images/proposito_sesion.png>]
 
-[9
+[8
 
-]
-<images/motivacion.png, id=86, 106.2369pt x 112.2594pt>
+]) (./seccion05_motivacion.tex
+<images/motivacion.png, id=74, 106.2369pt x 112.2594pt>
 File: images/motivacion.png Graphic file (type png)
 <use images/motivacion.png>
-Package luatex.def Info: images/motivacion.png  used on input line 131.
+Package luatex.def Info: images/motivacion.png  used on input line 2.
 (luatex.def)             Requested size: 123.49585pt x 130.49675pt.
 
 
-[10
+[9
 
 <./images/motivacion.png>]
 
-[11
+[10
 
-]
-<images/explica.png, id=102, 106.2369pt x 112.2594pt>
+]) (./seccion06_explica.tex
+<images/explica.png, id=89, 106.2369pt x 112.2594pt>
 File: images/explica.png Graphic file (type png)
 <use images/explica.png>
-Package luatex.def Info: images/explica.png  used on input line 146.
+Package luatex.def Info: images/explica.png  used on input line 2.
 (luatex.def)             Requested size: 123.49585pt x 130.49675pt.
 
 
-[12
+[11
 
 <./images/explica.png>]
-<assets/extracted/x65.jpeg, id=109, 514.92375pt x 923.45pt>
+<assets/extracted/x65.jpeg, id=97, 514.92375pt x 923.45pt>
 File: assets/extracted/x65.jpeg Graphic file (type jpg)
 <use assets/extracted/x65.jpeg>
-Package luatex.def Info: assets/extracted/x65.jpeg  used on input line 159.
+Package luatex.def Info: assets/extracted/x65.jpeg  used on input line 15.
 (luatex.def)             Requested size: 320.20013pt x 542.02673pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 159--159
+Underfull \hbox (badness 10000) in paragraph at lines 15--15
 []\TU/Montserrat(0)/m/it/13.7 Ex-pli-car los con-cep-tos cla-ve uti-li-zan-do es
 -que-mas, grá-fi-cos y dia-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 159--159
+Underfull \hbox (badness 10000) in paragraph at lines 15--15
 []\TU/Montserrat(0)/m/it/13.7 Fo-men-tar la in-da-ga-ción ac-ti-va, alen-tan-do
  el diá-lo-go y el pen-sa-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 159--159
+Underfull \hbox (badness 10000) in paragraph at lines 15--15
 []\TU/Montserrat(0)/m/it/13.7 Fa-ci-li-tar la vin-cu-la-ción del con-te-ni-do 
 aca-dé-mi-co con la reali-dad
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 159--159
+Underfull \hbox (badness 10000) in paragraph at lines 15--15
 []\TU/Montserrat(0)/m/it/13.7 Evi-tar so-bre-car-gar las dia-po-si-ti-vas con te
 x-to; prio-ri-zar re-cur-sos
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 159--159
+Underfull \hbox (badness 10000) in paragraph at lines 15--15
 []\TU/Montserrat(0)/m/it/13.7 Per-mi-tir que los es-tu-dian-tes cons-tru-yan nue
 -vos sig-ni-fi-ca-dos a
  []
 
 
 
-[13
+[12
 
 <./assets/extracted/x65.jpeg>]
-LaTeX Font Info:    Calculating math sizes for size <18.02> on input line 181.
+LaTeX Font Info:    Calculating math sizes for size <18.02> on input line 45.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <18.02> not available
-(Font)              size <17.28> substituted on input line 181.
+(Font)              size <17.28> substituted on input line 45.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <12.61394> not available
-(Font)              size <12> substituted on input line 181.
+(Font)              size <12> substituted on input line 45.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <18.02> not available
-(Font)              size <17.28> substituted on input line 181.
+(Font)              size <17.28> substituted on input line 45.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <12.61394> not available
-(Font)              size <12> substituted on input line 181.
+(Font)              size <12> substituted on input line 45.
 
+LaTeX Font Info:    Trying to load font information for U+msa on input line 45.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 45.
+
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <18.02> not available
-(Font)              size <17.28> substituted on input line 181.
+(Font)              size <17.28> substituted on input line 45.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <12.61394> not available
-(Font)              size <12> substituted on input line 181.
+(Font)              size <12> substituted on input line 45.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\TU/LatinModernSans(0)/b/n/18.02 Co-lum-na
- []
 
+[13
 
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\TU/LatinModernSans(0)/m/n/18.02 Con-te-ni-do fila 2
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\TU/LatinModernSans(0)/m/n/18.02 Con-te-ni-do
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\TU/LatinModernSans(0)/m/n/18.02 Con-te-ni-do fila 3
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\TU/LatinModernSans(0)/m/n/18.02 Con-te-ni-do
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\TU/LatinModernSans(0)/m/n/18.02 Con-te-ni-do fila 4
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\TU/LatinModernSans(0)/m/n/18.02 Con-te-ni-do
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\TU/LatinModernSans(0)/m/n/18.02 Con-te-ni-do fila 5
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 181--181
-[]|\TU/LatinModernSans(0)/m/n/18.02 Con-te-ni-do
- []
-
-
+]
 
 [14
 
 ]
-<images/aplica.png, id=125, 122.3772pt x 131.2905pt>
-File: images/aplica.png Graphic file (type png)
-<use images/aplica.png>
-Package luatex.def Info: images/aplica.png  used on input line 184.
-(luatex.def)             Requested size: 121.63554pt x 130.49483pt.
-
 
 [15
 
-<./images/aplica.png>]
+]
 
 [16
 
 ]
-<images/crea.png, id=137, 105.2733pt x 112.2594pt>
-File: images/crea.png Graphic file (type png)
-<use images/crea.png>
-Package luatex.def Info: images/crea.png  used on input line 206.
-(luatex.def)             Requested size: 122.37573pt x 130.49675pt.
-
 
 [17
 
-<./images/crea.png>]
+]
 
 [18
 
 ]
-<images/cierre.png, id=150, 130.3269pt x 122.3772pt>
-File: images/cierre.png Graphic file (type png)
-<use images/cierre.png>
-Package luatex.def Info: images/cierre.png  used on input line 222.
-(luatex.def)             Requested size: 138.96515pt x 130.48853pt.
-
 
 [19
 
-<./images/cierre.png>]
-File: assets/extracted/x21.jpeg Graphic file (type jpg)
-<use assets/extracted/x21.jpeg>
-Package luatex.def Info: assets/extracted/x21.jpeg  used on input line 232.
-(luatex.def)             Requested size: 341.27023pt x 191.96451pt.
+]
+LaTeX Font Info:    Calculating math sizes for size <18> on input line 137.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <18> not available
+(Font)              size <17.28> substituted on input line 137.
+
+
+LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <12.59995> not available
+(Font)              size <12> substituted on input line 137.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <18> not available
+(Font)              size <17.28> substituted on input line 137.
+
+
+LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <12.59995> not available
+(Font)              size <12> substituted on input line 137.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <18> not available
+(Font)              size <17.28> substituted on input line 137.
+
+
+LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <12.59995> not available
+(Font)              size <12> substituted on input line 137.
+
 
 
 [20
@@ -1724,28 +1862,97 @@ Package luatex.def Info: assets/extracted/x21.jpeg  used on input line 232.
 
 [21
 
-]
+])
+\openout4 = main.vrb
+ (./main.vrb
+LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <10> not available
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 32.
+)
 
-File: assets/extracted/x21.jpeg Graphic file (type jpg)
-<use assets/extracted/x21.jpeg>
-Package luatex.def Info: assets/extracted/x21.jpeg  used on input line 241.
-(luatex.def)             Requested size: 963.3624pt x 542.06006pt.
-File: logonuevoupeu-blue.pdf Graphic file (type pdf)
-<use logonuevoupeu-blue.pdf>
-Package luatex.def Info: logonuevoupeu-blue.pdf  used on input line 241.
-(luatex.def)             Requested size: 180.68704pt x 42.71637pt.
 [22
 
 ]
-\tf@nav=\write7
+\openout4 = main.vrb
+ (./main.vrb
+(/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+))
 
-\openout7 = main.nav
-\tf@toc=\write8
+[23
 
-\openout8 = main.toc
-\tf@snm=\write9
+] (./seccion07_aplica.tex
+<images/aplica.png, id=220, 122.3772pt x 131.2905pt>
+File: images/aplica.png Graphic file (type png)
+<use images/aplica.png>
+Package luatex.def Info: images/aplica.png  used on input line 2.
+(luatex.def)             Requested size: 121.63554pt x 130.49483pt.
 
-\openout9 = main.snm
+
+[24
+
+<./images/aplica.png>]
+
+[25
+
+]) (./seccion08_crea.tex
+<images/crea.png, id=232, 105.2733pt x 112.2594pt>
+File: images/crea.png Graphic file (type png)
+<use images/crea.png>
+Package luatex.def Info: images/crea.png  used on input line 2.
+(luatex.def)             Requested size: 122.37573pt x 130.49675pt.
+
+
+[26
+
+<./images/crea.png>]
+
+[27
+
+]) (./seccion09_cierre.tex
+<images/cierre.png, id=244, 130.3269pt x 122.3772pt>
+File: images/cierre.png Graphic file (type png)
+<use images/cierre.png>
+Package luatex.def Info: images/cierre.png  used on input line 2.
+(luatex.def)             Requested size: 138.96515pt x 130.48853pt.
+
+
+[28
+
+<./images/cierre.png>]
+File: assets/extracted/x21.jpeg Graphic file (type jpg)
+<use assets/extracted/x21.jpeg>
+Package luatex.def Info: assets/extracted/x21.jpeg  used on input line 12.
+(luatex.def)             Requested size: 341.27023pt x 191.96451pt.
+
+
+[29
+
+]) (./seccion10_referencias.tex
+
+[30
+
+]) (./seccion11_gracias.tex
+
+File: assets/extracted/x21.jpeg Graphic file (type jpg)
+<use assets/extracted/x21.jpeg>
+Package luatex.def Info: assets/extracted/x21.jpeg  used on input line 2.
+(luatex.def)             Requested size: 963.3624pt x 542.06006pt.
+File: images/logonuevoupeu-blue.pdf Graphic file (type pdf)
+<use images/logonuevoupeu-blue.pdf>
+Package luatex.def Info: images/logonuevoupeu-blue.pdf  used on input line 2.
+(luatex.def)             Requested size: 180.68704pt x 42.71637pt.
+[31
+
+])
+\tf@nav=\write8
+
+\openout8 = main.nav
+\tf@toc=\write9
+
+\openout9 = main.toc
+\tf@snm=\write10
+
+\openout10 = main.snm
  (./main.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
@@ -1764,31 +1971,40 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 )
 
 Here is how much of LuaTeX's memory you used:
- 36440 strings out of 475506
- 125165,1977958 words of node,token memory allocated
- 2464 words of node memory still in use:
+ 49701 strings out of 475506
+ 195590,2373549 words of node,token memory allocated
+ 2456 words of node memory still in use:
    38 hlist, 6 vlist, 4 rule, 8 disc, 1 local_par, 58 glue, 8 kern, 10 penalty, 
-56 glyph, 99 attribute, 89 glue_spec, 99 attribute_list, 5 write, 1 save_pos, 35
- pdf_literal, 10 pdf_colorstack nodes
-   avail lists: 1:2,2:901,3:745,4:253,5:492,6:60,7:2876,8:27,9:623,10:24,11:343
- 58440 multiletter control sequences out of 65536+600000
- 129 fonts using 28801271 bytes
- 128i,14n,116p,692b,1963s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmmono10-regular.ot
-f></usr/local/texlive/2025/texmf-dist/fonts/opentype/public/montserrat/Montserra
-t-Regular.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/public/montserr
-at/Montserrat-BoldItalic.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/
-public/montserrat/Montserrat-Italic.otf></usr/local/texlive/2025/texmf-dist/font
-s/opentype/public/lm/lmmono12-regular.otf></usr/local/texlive/2025/texmf-dist/fo
-nts/opentype/public/lm/lmsans10-bold.otf></usr/local/texlive/2025/texmf-dist/fon
-ts/opentype/public/lm/lmsans17-oblique.otf></usr/local/texlive/2025/texmf-dist/f
-onts/opentype/public/lm/lmsans17-regular.otf></usr/local/texlive/2025/texmf-dist
-/fonts/opentype/public/montserrat/Montserrat-Bold.otf></usr/local/texlive/2025/t
-exmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on main.pdf (22 pages, 1665124 bytes).
+56 glyph, 102 attribute, 85 glue_spec, 102 attribute_list, 5 write, 1 save_pos, 
+35 pdf_literal, 10 pdf_colorstack nodes
+   avail lists: 1:3,2:2873,3:1770,4:560,5:6007,6:55,7:4346,8:27,9:10136,10:25,11
+:436
+ 71332 multiletter control sequences out of 65536+600000
+ 152 fonts using 33124111 bytes
+ 128i,22n,116p,724b,3021s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmmono10-italic.otf
+></usr/local/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmmonolt10-bold.ot
+f></usr/local/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmmono10-regular.
+otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/public/lm/lmroman17-regul
+ar.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/public/montserrat/Mont
+serrat-Regular.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/public/lm/
+lmmono12-regular.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/public/l
+m/lmsans17-oblique.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/public
+/lm/lmsans10-oblique.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/publ
+ic/montserrat/Montserrat-BoldItalic.otf></usr/local/texlive/2025/texmf-dist/font
+s/opentype/public/montserrat/Montserrat-Italic.otf></usr/local/texlive/2025/texm
+f-dist/fonts/opentype/public/lm/lmsans17-regular.otf></usr/local/texlive/2025/te
+xmf-dist/fonts/opentype/public/lm/lmsans10-bold.otf></usr/local/texlive/2025/tex
+mf-dist/fonts/opentype/public/montserrat/Montserrat-Bold.otf></usr/local/texlive
+/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2
+025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/local/texlive/202
+5/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2025/t
+exmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/local/texlive/2025/texm
+f-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
+Output written on main.pdf (31 pages, 1736368 bytes).
 
-PDF statistics: 247 PDF objects out of 1000 (max. 8388607)
- 165 compressed objects within 2 object streams
- 50 named destinations out of 1000 (max. 131072)
- 16 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 377 PDF objects out of 1000 (max. 8388607)
+ 249 compressed objects within 3 object streams
+ 68 named destinations out of 1000 (max. 131072)
+ 226 words of extra memory for PDF output out of 10000 (max. 100000000)
 

@@ -67,6 +67,26 @@
 \setbeamertemplate{itemize subitem}{\raise0.15em\hbox{\tikz\fill[UPEUGoldB] (0,0) circle (0.7mm);}}
 \setbeamercolor{itemize item}{fg=UPEULightBlue}
 
+% Block colors (using UPEU corporate colors)
+\definecolor{UPEUNightBlueLight}{RGB}{179,201,224}    % Light variant for body
+\definecolor{UPEULightBlueLight}{RGB}{204,241,252}    % Light variant for body
+\definecolor{UPEUGoldLight}{RGB}{255,243,205}         % Light variant for body
+
+% Configure block appearance
+\setbeamertemplate{blocks}[rounded][shadow=true]
+
+% Regular block colors (UPEU Night Blue)
+\setbeamercolor{block title}{bg=UPEUNightBlue,fg=white}
+\setbeamercolor{block body}{bg=UPEUNightBlueLight,fg=black}
+
+% Example block colors (UPEU Light Blue)
+\setbeamercolor{block title example}{bg=UPEULightBlue,fg=white}
+\setbeamercolor{block body example}{bg=UPEULightBlueLight,fg=black}
+
+% Alert block colors (UPEU Gold)
+\setbeamercolor{block title alerted}{bg=UPEUGoldB,fg=black}
+\setbeamercolor{block body alerted}{bg=UPEUGoldLight,fg=black}
+
 % Common background: fondo + subtle geometric accents
 \newcommand{\UPEUBackgroundDefault}{%
   \setbeamertemplate{background}{%
@@ -119,7 +139,7 @@
 
       % Logo (top right) — as in PDF (pages 2 & 22)
       \node[anchor=north west,inner sep=0pt] at ([xshift=748.08bp,yshift=-12.24bp]current page.north west)
-        {\includegraphics[width=180bp,height=60bp,keepaspectratio]{logonuevoupeu-blue.pdf}};
+        {\includegraphics[width=180bp,height=60bp,keepaspectratio]{images/logonuevoupeu-blue.pdf}};
     \end{tikzpicture}%
   }%
 }
@@ -137,7 +157,7 @@
           {\includegraphics[width=\paperwidth,height=\paperheight]{assets/extracted/x21.jpeg}};
       }{%
         \node[anchor=center,inner sep=0pt] at (current page.center)
-          {\includegraphics[width=\paperwidth,height=\paperheight]{fondo_upeu.png}};
+          {\includegraphics[width=\paperwidth,height=\paperheight]{images/fondo_upeu.png}};
       }%
 
       % Left bar (exact match from PDF: 61.20bp wide, rounded only on right side)
@@ -150,7 +170,7 @@
 
       % Logo (top right) — as in PDF (pages 2 & 22)
       \node[anchor=north west,inner sep=0pt] at ([xshift=748.08bp,yshift=-12.24bp]current page.north west)
-        {\includegraphics[width=180bp,height=60bp,keepaspectratio]{logonuevoupeu-blue.pdf}};
+        {\includegraphics[width=180bp,height=60bp,keepaspectratio]{images/logonuevoupeu-blue.pdf}};
     \end{tikzpicture}%
   }%
 }

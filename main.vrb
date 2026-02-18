@@ -1,0 +1,48 @@
+\begin{tikzpicture}[remember picture,overlay]
+    % Top bar (dark blue) - rounded only bottom corners
+    \fill[UPEUNightBlue]
+      ([xshift=256bp,yshift=-12bp]current page.north west) --
+      ([xshift=704bp,yshift=-12bp]current page.north west)
+      [rounded corners=25bp] --
+      ([xshift=704bp,yshift=-50bp]current page.north west) --
+      ([xshift=256bp,yshift=-50bp]current page.north west)
+      [sharp corners] -- cycle;
+
+    % Bottom rounded bar (gold) - fully rounded and centered
+    \fill[UPEUGoldB,rounded corners=10bp]
+      ([xshift=339bp,yshift=-495bp]current page.north west)
+      rectangle ([xshift=621bp,yshift=-510bp]current page.north west);
+
+    % Title (centered)
+    \node[text width=600bp,align=center] at ([xshift=480bp,yshift=-110bp]current page.north west)
+      {{\sffamily\bfseries\fontsize{28}{32}\selectfont\color{UPEUNightBlue}Código fuente: Python}};
+  \end{tikzpicture}
+
+  % Content placed outside tikzpicture for fragile compatibility
+  \vspace{3.5cm}
+  \begin{center}
+  \begin{minipage}{0.85\textwidth}
+    {\UPEUAvenir\fontsize{18}{24}\selectfont\color{black}
+    \begin{itemize}
+      \item Ejemplo de código Python con resaltado de sintaxis
+    \end{itemize}
+    \vspace{0.2cm}
+    \begin{lstlisting}[language=Python,caption={Función para calcular promedio de notas}]
+def calcular_promedio(numeros):
+    """Calcula el promedio de una lista de números"""
+    if not numeros:
+        return 0
+    return sum(numeros) / len(numeros)
+
+# Ejemplo de uso
+notas = [15, 18, 16, 17, 19]
+promedio = calcular_promedio(notas)
+print(f"El promedio es: {promedio:.2f}")
+    \end{lstlisting}
+    \vspace{0.2cm}
+    \begin{itemize}
+      \item Los comentarios aparecen en verde y las palabras clave en azul
+    \end{itemize}
+    }
+  \end{minipage}
+  \end{center}

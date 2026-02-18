@@ -18,226 +18,201 @@
 \usepackage[backend=biber,style=numeric,sorting=none]{biblatex}
 \addbibresource{referencias.bib}
 
+% Paquetes para incluir código fuente
+\usepackage{listings}
+\usepackage{xcolor}
+
+% Paquete para gráficos
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+% Definición de colores RGB para resaltado de código (truecolor)
+\definecolor{codeKeyword}{RGB}{0,102,204}      % Azul para palabras clave
+\definecolor{codeComment}{RGB}{106,153,85}     % Verde para comentarios
+\definecolor{codeString}{RGB}{206,145,120}     % Naranja suave para cadenas
+\definecolor{codeNumber}{RGB}{181,206,168}     % Verde claro para números
+\definecolor{codeFunction}{RGB}{220,220,170}   % Amarillo pálido para funciones
+\definecolor{codeLineNum}{RGB}{128,128,128}    % Gris para números de línea
+
+\renewcommand{\lstlistingname}{Código}
+\lstset{
+  basicstyle=\ttfamily\small\color{black},
+  frame=single,
+  breaklines=true,
+  columns=flexible,
+  keepspaces=true,
+  showstringspaces=false,
+  keywordstyle=\color{codeKeyword}\bfseries,
+  commentstyle=\color{codeComment}\itshape,
+  stringstyle=\color{codeString},
+  identifierstyle=\color{black},
+  language=SQL,
+  morekeywords={CREATE,TABLE,INTEGER,VARCHAR,CHAR,DATE,NOT,NULL},
+  emphstyle=\color{codeKeyword}\bfseries,
+  numbers=left,
+  numberstyle=\tiny\color{codeLineNum},
+  numbersep=8pt,
+  captionpos=b,
+  abovecaptionskip=5pt,
+  belowcaptionskip=5pt
+}
+
+\usepackage{fancyvrb}
+\DefineVerbatimEnvironment{SQLCode}{Verbatim}{
+  fontsize=\small,
+  frame=single,
+  framesep=3mm,
+  numbers=left,
+  numbersep=5pt
+}
+
 \title{Plantilla PPT 2026}
 \author{}
 \date{}
 
 \begin{document}
 
-% 01) Indicaciones para diseño (sin fondo)
-\begin{frame}[plain]
-  \hspace{0.5cm}\begin{minipage}{0.85\textwidth}
-    \vspace*{0.2cm}
-    {\usebeamerfont{frametitle}\color{UPEUNightBlue}INDICACIONES PARA DISEÑO\par}
-    \vspace{0.35cm}
-    {\UPEUAvenir\fontsize{18}{22}\selectfont
-    \begin{itemize}
-      \item Texto de título: Montserrat– tamaño 36 – azul noche
-      \item Subtítulos: Avenir Next LT Pro– tamaño 20 – amarillo dorado
-      \item Texto de contenido: Avenir Next LT Pro– tamaño 18 – color negro
-    \end{itemize}
-    \vspace{0.2cm}
-    \textit{*Los tamaños son referenciales, pueden varían según vea pertinente el docente}\par
-    \vspace{0.35cm}
-    \textbf{Colores y sus códigos:}\par
-    \vspace{0.15cm}
-    \colorbox{UPEUGoldA}{\makebox[1.2cm][c]{\phantom{X}}} \texttt{\#FACF70}\par
-    \vspace{0.1cm}
-    \colorbox{UPEUGoldB}{\makebox[1.2cm][c]{\phantom{X}}} \texttt{\#FEC000}\par
-    \vspace{0.1cm}
-    \colorbox{UPEULightBlue}{\makebox[1.2cm][c]{\phantom{X}}} \texttt{\#00A2E4}\par
-    \vspace{0.1cm}
-    \colorbox{UPEUNightBlue}{\makebox[1.2cm][c]{\phantom{X}}} \texttt{\#003567}\par
-    \vspace{0.35cm}
-    Todas las imágenes deben ser referenciadas de la siguiente manera:\par
-    \textit{Imagen extraída de: Unesco}\par
-    Debe ser en texto tamaño 12 y cursiva\par
-  }
-  \end{minipage}
-\end{frame}
-
-% 02) Portada
+% 01) Portada
 \UPEUCoverFrame{EP. INGENERÍA DE SISTEMAS}{NOMBRE DE LA SESIÓN}{SESIÓN 01}{NOMBRE DEL DOCENTE}
 
-% 03) Sección
-\UPEUSectionFrame{PRESENTACIÓN DEL CURSO}
+% Sección 1: Presentación y Sílabo (diapositivas 2-3)
+\input{seccion01_presentacion.tex}
 
-% 04) Contenido: Sílabo
-\UPEUSilaboFrame{Sílabo del curso}{%
-Aquí puede adjuntar el sílabo en pdf como imagen o enlace directo a la plataforma.
-}
+% Sección 2: Índice (diapositiva 4)
+\input{seccion02_indice.tex}
 
-% 05) Índice
-\UPEUIndexFrame{%
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum\\
-has been the industry's standard dummy \cite{lamport1994latex}.
-}{%
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum\\
-has been the industry's standard dummy \cite{tantau2023beamer}.
-}{%
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum\\
-has been the industry's standard dummy.
-}{%
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum\\
-has been the industry's standard dummy.
-}{%
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum\\
-has been the industry's standard dummy.
-}
+% Sección 3: Meditación - IFE (diapositivas 5-6)
+\input{seccion03_meditacion.tex}
 
-% 06) Sección
-\UPEUSectionFrame[images/meditacion_ife.png]{MEDITACIÓN - IFE}
+% Sección 4: Propósito de Sesión (diapositivas 7-8)
+\input{seccion04_proposito.tex}
 
-% 07) MEDITACIÓN - IFE
-\UPEUMeditacionFrame{MEDITACIÓN - IFE}{%
-La {\bfseries meditación IFE} debe integrar la fe con los aprendizajes académicos, utilizando recursos\\
-que fomenten la reflexión espiritual al inicio de la clase \cite{gratzer2016practical}.
-}{%
-Opciones para la meditación:
-}{%
-Versículo bíblico:
-}{%
-Matutina:
-}{%
-Video con pregunta:
-}{%
-Tiempo aproximado:
-}{%
-La meditación debe ser breve (5-7 minutos).
-}
+% Sección 5: Motivación (diapositivas 9-10)
+\input{seccion05_motivacion.tex}
 
-% 08) Sección
-\UPEUSectionFrame[images/proposito_sesion.png]{PROPÓSITO DE SESIÓN}
+% Sección 6: Explica (diapositivas 11-16)
+\input{seccion06_explica.tex}
 
-% 09) Contenido: Propósito (instrucción)
-\UPEUMeditacionFrame{PROPÓSITO DE SESIÓN}{%
-Instrucción para el docente: El propósito de la sesión debe ser redactado de manera clara, concisa y específica.\\
-Utilice la siguiente fórmula para estructurarlo: \textbf{{\color{UPEUNightBlue}Verbo} + {\color{UPEUGoldB}Objeto} + {\color{UPEULightBlue}Condición}}.
-}{%
-Compones de la fórmula:
-}{%
-{\color{UPEUNightBlue}Verbo:} Debe ser un verbo que describa la acción principal que se espera que el estudiante realice.
-}{%
-{\color{UPEUGoldB}Objeto:} Es lo que el estudiante aprenderá o logrará.
-}{%
-{\color{UPEULightBlue}Condición:} La condición o el contexto bajo el cual se logrará el aprendizaje (esto puede incluir el uso de recursos, el contexto o el resultado esperado).
-}{%
-Ejemplo:
-}{%
-Al final de la sesión, el estudiante reconocerá los tipos de liderazgo y su aplicación en el entorno laboral, a partir del análisis de situaciones reales.
-}
+% 17) Código fuente con lstlisting - este frame debe estar en main.tex para usar [fragile]
+\begingroup
+\UPEUBackgroundClean
+\begin{frame}[fragile,plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    % Top bar (dark blue) - rounded only bottom corners
+    \fill[UPEUNightBlue] 
+      ([xshift=256bp,yshift=-12bp]current page.north west) -- 
+      ([xshift=704bp,yshift=-12bp]current page.north west) 
+      [rounded corners=25bp] -- 
+      ([xshift=704bp,yshift=-50bp]current page.north west) -- 
+      ([xshift=256bp,yshift=-50bp]current page.north west) 
+      [sharp corners] -- cycle;
+    
+    % Bottom rounded bar (gold) - fully rounded and centered
+    \fill[UPEUGoldB,rounded corners=10bp] 
+      ([xshift=339bp,yshift=-495bp]current page.north west) 
+      rectangle ([xshift=621bp,yshift=-510bp]current page.north west);
+    
+    % Title (centered)
+    \node[text width=600bp,align=center] at ([xshift=480bp,yshift=-110bp]current page.north west)
+      {{\sffamily\bfseries\fontsize{28}{32}\selectfont\color{UPEUNightBlue}Código fuente: SQL}};
+  \end{tikzpicture}
+  
+  % Content placed outside tikzpicture for fragile compatibility
+  \vspace{3.5cm}
+  \begin{center}
+  \begin{minipage}{0.85\textwidth}
+    {\UPEUAvenir\fontsize{18}{24}\selectfont\color{black}
+    \begin{itemize}
+      \item Puede incluir fácilmente código fuente con el paquete \texttt{listings}, para ello debe estar en el archivo principal (main.tex) y el frame debe declararse como: {\ttfamily\small\textbackslash begin\{frame\}[fragile]\{Nombre\}}
+      \item El paquete permite resaltado de sintaxis para múltiples lenguajes: SQL, Python, Java, C++, etc.
+    \end{itemize}
+    \vspace{0.2cm}
+    \begin{lstlisting}[language=SQL,caption={Creación de tabla DEPARTAMENTO en SQL}]
+CREATE TABLE DEPARTAMENTO(
+  DNumero     INTEGER    NOT NULL,
+  DNombre     VARCHAR(10) NOT NULL,
+  CPFGerente  CHAR(11),
+  Datainicio  DATE
+);
+    \end{lstlisting}
+    \vspace{0.2cm}
+    \begin{itemize}
+      \item El frame debe declararse como: {\ttfamily\small\textbackslash begin\{frame\}[fragile]\{Nombre\}}
+    \end{itemize}
+    }
+  \end{minipage}
+  \end{center}
+\end{frame}
+\endgroup
 
-% 10) Sección
-\UPEUSectionFrame[images/motivacion.png]{MOTIVACIÓN}
+% 18) Código fuente Python - este frame debe estar en main.tex para usar [fragile]
+\begingroup
+\UPEUBackgroundClean
+\begin{frame}[fragile,plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    % Top bar (dark blue) - rounded only bottom corners
+    \fill[UPEUNightBlue] 
+      ([xshift=256bp,yshift=-12bp]current page.north west) -- 
+      ([xshift=704bp,yshift=-12bp]current page.north west) 
+      [rounded corners=25bp] -- 
+      ([xshift=704bp,yshift=-50bp]current page.north west) -- 
+      ([xshift=256bp,yshift=-50bp]current page.north west) 
+      [sharp corners] -- cycle;
+    
+    % Bottom rounded bar (gold) - fully rounded and centered
+    \fill[UPEUGoldB,rounded corners=10bp] 
+      ([xshift=339bp,yshift=-495bp]current page.north west) 
+      rectangle ([xshift=621bp,yshift=-510bp]current page.north west);
+    
+    % Title (centered)
+    \node[text width=600bp,align=center] at ([xshift=480bp,yshift=-110bp]current page.north west)
+      {{\sffamily\bfseries\fontsize{28}{32}\selectfont\color{UPEUNightBlue}Código fuente: Python}};
+  \end{tikzpicture}
+  
+  % Content placed outside tikzpicture for fragile compatibility
+  \vspace{3.5cm}
+  \begin{center}
+  \begin{minipage}{0.85\textwidth}
+    {\UPEUAvenir\fontsize{18}{24}\selectfont\color{black}
+    \begin{itemize}
+      \item Ejemplo de código Python con resaltado de sintaxis
+    \end{itemize}
+    \vspace{0.2cm}
+    \begin{lstlisting}[language=Python,caption={Función para calcular promedio de notas}]
+def calcular_promedio(numeros):
+    """Calcula el promedio de una lista de números"""
+    if not numeros:
+        return 0
+    return sum(numeros) / len(numeros)
 
-% 11) Contenido: Motivación
-\UPEUInstructionFrame{MOTIVACIÓN}{%
-Instrucción para el docente \cite{mittelbach2004latex}:
-\begin{itemize}
-  \item Crear un ambiente emocional positivo y cercano con los estudiantes.
-  \item Utilizar actividades introductorias que despierten el interés y conecten con el propósito de la sesión.
-  \item Emplear casos reales, videos, estadísticas impactantes o preguntas provocadoras relacionadas con el tema.
-  \item Utilizar herramientas digitales interactivas como Mentimeter, Kahoot o Quizizz para fomentar la participación activa.
-  \item Relacionar los saberes previos de los estudiantes con el contenido de la clase.
-\end{itemize}
-}
+# Ejemplo de uso
+notas = [15, 18, 16, 17, 19]
+promedio = calcular_promedio(notas)
+print(f"El promedio es: {promedio:.2f}")
+    \end{lstlisting}
+    \vspace{0.2cm}
+    \begin{itemize}
+      \item Los comentarios aparecen en verde y las palabras clave en azul
+    \end{itemize}
+    }
+  \end{minipage}
+  \end{center}
+\end{frame}
+\endgroup
 
-% 12) Sección
-\UPEUSectionFrame[images/explica.png]{EXPLICA}
+% Sección 7: Aplica (diapositivas 19-20)
+\input{seccion07_aplica.tex}
 
-% 13) Contenido: Explica
-\UPEUTopicWithRightImageFrame{Nombre del tema}{%
-\UPEUGreyBullet{Explicar los conceptos clave utilizando esquemas, gráficos y diapositivas claras \cite{beamer2021user}.}
-\UPEUGreyBullet{Fomentar la indagación activa, alentando el diálogo y el pensamiento crítico.}
-\UPEUGreyBullet{Facilitar la vinculación del contenido académico con la realidad profesional de los estudiantes.}
-\UPEUGreyBullet{Evitar sobrecargar las diapositivas con texto; priorizar recursos visuales que faciliten la comprensión.}
-\UPEUGreyBullet{Permitir que los estudiantes construyan nuevos significados a partir de sus conocimientos previos.}
-\vspace{0.2cm}
-Esta sección debe de contener como \textbf{máximo 20 a 30 diapositivas considerando las horas del desarrollo de clase.}\par
-\vspace{0.4cm}
-{\color{black}\textbf{*(Esta información es referencial para el diseño del tema)}}
-}{assets/extracted/x65.jpeg}
+% Sección 8: Crea (diapositivas 21-22)
+\input{seccion08_crea.tex}
 
-% 14) Contenido: Placeholder
-\UPEUInstructionFrame{}{%
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.\par
-\vspace{0.35cm}
-\begin{tabular}{|p{7cm}|p{4cm}|p{3cm}|}
-  \hline
-  \rowcolor{UPEUNightBlue}
-  \color{white}\textbf{Columna 1} & \color{white}\textbf{Columna 2} & \color{white}\textbf{Columna 3} \\
-  \hline
-  \rowcolor{UPEULightBlue!30}
-  Contenido fila 2 col 1 & Contenido fila 2 col 2 & Contenido fila 2 col 3 \\
-  \hline
-  Contenido fila 3 col 1 & Contenido fila 3 col 2 & Contenido fila 3 col 3 \\
-  \hline
-  \rowcolor{UPEULightBlue!30}
-  Contenido fila 4 col 1 & Contenido fila 4 col 2 & Contenido fila 4 col 3 \\
-  \hline
-  Contenido fila 5 col 1 & Contenido fila 5 col 2 & Contenido fila 5 col 3 \\
-  \hline
-\end{tabular}
-}
+% Sección 9: Cierre (diapositivas 23-24)
+\input{seccion09_cierre.tex}
 
-% 15) Sección
-\UPEUSectionFrame[images/aplica.png]{APLICA}
+% Sección 10: Referencias (diapositiva 25)
+\input{seccion10_referencias.tex}
 
-% 16) Contenido: Actividad práctica
-\UPEUActivityFrame{ACTIVIDAD PRÁCTICA}{%
-Instrucción para el docente:
-\begin{itemize}
-  \item Llevar a cabo una actividad práctica que permita a los estudiantes aplicar lo aprendido.
-  \item Proporcionar instrucciones claras y detalladas para la actividad.
-  \item Las actividades pueden incluir análisis de casos, ejercicios prácticos, o trabajos colaborativos.
-  \item Asegurarse de que los estudiantes transfieran lo aprendido a situaciones reales o simuladas.
-\end{itemize}
-\vspace{0.2cm}
-Para la actividad se debe considerar la siguiente estructura:
-\begin{itemize}
-  \item \textbf{Título de actividad:}
-  \item \textbf{Objetivo de la actividad:}
-  \item \textbf{Instrucciones:} (En esta parte es esencial que el docente redacte el paso a paso de la actividad para el alumno)
-  \item \textbf{Lista de cotejo:}
-\end{itemize}
-}
-
-% 17) Sección
-\UPEUSectionFrame[images/crea.png]{CREA}
-
-% 18) Contenido: Actividad autónoma
-\UPEUAutonomousFrame{ACTIVIDAD AUTÓNOMA}{%
-  En esta sección colocaremos la actividad autónoma perteneciente a la sesión, con la siguiente estructura:\par
-  \vspace{0.25cm}
-  \textbf{Estructura:}
-  \begin{itemize}
-    \item \textbf{Título del reto}
-    \item \textbf{Objetivo de la actividad}
-    \item \textbf{Instrucciones claras y realistas}
-    \item \textbf{Criterios de evaluación o rúbrica}
-  \end{itemize}
-}
-
-% 19) Sección
-\UPEUSectionFrame[images/cierre.png]{CIERRE}
-
-% 20) Contenido: Cierre
-\UPEUTitledContentFrame[assets/extracted/x21.jpeg]{CIERRE}{%
-\begin{itemize}
-  \item Realizar un resumen breve de los puntos clave.
-  \item Utilizar dinámicas participativas o herramientas digitales para reflexionar sobre los logros alcanzados.
-  \item Facilitar la metacognición permitiendo que los estudiantes reflexionen sobre lo aprendido.
-  \item Ayudar a los estudiantes a proyectar lo aprendido hacia futuras aplicaciones en contextos académicos y profesionales.
-\end{itemize}
-}
-
-% 21) Contenido: Referencias
-\UPEUReferencesFrame{%
-  \nocite{*}
-  \printbibliography[heading=none]
-}
-
-% 22) Gracias
-\UPEUThanksFrame
+% Sección 11: Gracias (diapositiva 26)
+\input{seccion11_gracias.tex}
 
 \end{document}
