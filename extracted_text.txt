@@ -1,0 +1,256 @@
+INDICACIONES PARA DISEÑO
+Texto de título: Montserrat– tamaño 36 – azul noche
+Subtítulos: Avenir Next LT Pro– tamaño 20 – amarillo dorado
+Texto de contenido: Avenir Next LT Pro– tamaño 18 – color negro
+*Los tamaños son referenciales, pueden varían según vea pertinente el docente
+Colores y sus códigos:
+#FACF70
+#FEC000
+#00A2E4
+#003567
+Todas las imágenes deben ser referenciadas 
+de la siguiente manera:
+Imagen extraída de: Unesco 
+Debe ser en texto tamaño 12 y cursiva
+
+===== PAGE BREAK =====
+
+EP INGENERÍA AMBIENTAL
+NOMBRE DE LA SESIÓN
+SESIÓN 01
+NOMBRE DEL DOCENTE
+
+===== PAGE BREAK =====
+
+PRESENTACIÓN DEL CURSO
+
+===== PAGE BREAK =====
+
+Sílabo del curso
+Aquí puede adjuntar el sílabo en pdf como imagen o 
+enlace directo a la plataforma.
+
+===== PAGE BREAK =====
+
+1
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum 
+has been the industry's standard dummy.
+ÍNDICE
+2
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum 
+has been the industry's standard dummy.
+3
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum 
+has been the industry's standard dummy.
+4
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum 
+has been the industry's standard dummy.
+5
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum 
+has been the industry's standard dummy.
+
+===== PAGE BREAK =====
+
+MEDITACIÓN - IFE
+
+===== PAGE BREAK =====
+
+MEDITACIÓN - IFE
+La meditación IFE debe integrar la fe con los aprendizajes académicos, utilizando recursos 
+que fomenten la reflexión espiritual al inicio de la clase.
+Opciones para la meditación:
+•
+Versículo bíblico:
+•
+Matutina:
+•
+Video con pregunta:
+Tiempo aproximado: La meditación debe ser breve (5-7 minutos).
+
+===== PAGE BREAK =====
+
+PROPÓSITO DE SESIÓN
+
+===== PAGE BREAK =====
+
+Instrucción para el docente:El propósito de la sesión debe ser redactado de manera
+clara,concisayespecífica.
+Utilicelasiguientefórmulaparaestructurarlo:Verbo+Objeto+Condición.
+• Verbo:Debeserunverboquedescribalaacciónprincipalqueseesperaqueel
+estudianterealice.
+• Objeto:Esloqueelestudianteaprenderáologrará.
+• Condición:Lacondiciónoelcontextobajoelcualselograráelaprendizaje(esto
+puedeincluirelusoderecursos,elcontextooelresultadoesperado).
+Ejemplo: Al final de la sesión, el estudiante reconocerá los tipos de
+liderazgo y su aplicación en el entorno laboral, a partir del análisis de
+situaciones reales.
+PROPÓSITO DE SESIÓN
+
+===== PAGE BREAK =====
+
+PROPÓSITO DE SESIÓN
+MOTIVACIÓN
+
+===== PAGE BREAK =====
+
+Instrucción para el docente:
+•
+Crear un ambiente emocional positivo y cercano con los estudiantes.
+•
+Utilizar actividades introductorias que despierten el interés y conecten 
+con el propósito de la sesión.
+•
+Emplear casos reales, videos, estadísticas impactantes o preguntas 
+provocadoras relacionadas con el tema.
+•
+Utilizar herramientas digitales interactivas como Mentimeter, Kahoot o 
+Quizizz para fomentar la participación activa.
+•
+Relacionar los saberes previos de los estudiantes con el contenido de la 
+clase.
+MOTIVACIÓN
+
+===== PAGE BREAK =====
+
+EXPLICA
+
+===== PAGE BREAK =====
+
+Nombre del tema
+•
+Explicar los conceptos clave utilizando esquemas, gráficos y diapositivas claras.
+•
+Fomentar la indagación activa, alentando el diálogo y el pensamiento crítico.
+•
+Facilitar la vinculación del contenido académico con la realidad profesional de los
+estudiantes.
+•
+Evitar sobrecargar las diapositivas con texto; priorizar recursos visuales que
+faciliten la comprensión.
+•
+Permitir que los estudiantes construyan nuevos significados a partir de sus
+conocimientos previos.
+Esta sección debe de contener como máximo 20 a 30 diapositivas considerando las
+horas del desarrollo de clase.
+*(Esta información es referencial para el diseño del tema)
+
+===== PAGE BREAK =====
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has 
+been the industry's standard dummy text ever since the 1500s, when an unknown printer took 
+a galley of type and scrambled it to make a type specimen book.
+xxxxxxxxxxxxxxx
+xxxxxxxxxxxxxxx
+xxxxxxxxxxxxxxx
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+
+===== PAGE BREAK =====
+
+APLICA
+
+===== PAGE BREAK =====
+
+ACTIVIDAD PRÁCTICA
+•
+Llevar a cabo una actividad práctica que permita a los estudiantes aplicar lo 
+aprendido.
+•
+Proporcionar instrucciones claras y detalladas para la actividad.
+•
+Las actividades pueden incluir análisis de casos, ejercicios prácticos, o trabajos 
+colaborativos.
+•
+Asegurarse de que los estudiantes transfieran lo aprendido a situaciones reales o 
+simuladas.
+Para la actividad se debe considerar la siguiente estructura:
+•
+Título de actividad:
+•
+Objetivo de la actividad
+•
+Instrucciones: (En esta parte es esencial que el docente redacte el paso a paso 
+de la actividad para el alumno)
+•
+Lista de cotejo
+
+===== PAGE BREAK =====
+
+CREA
+
+===== PAGE BREAK =====
+
+ACTIVIDAD AUTÓNOMA
+En esta sección colocaremos la actividad autónoma perteneciente a la 
+sesión, con la siguiente estructura:
+Estructura:
+•
+Título del reto
+•
+Objetivo de la actividad
+•
+Instrucciones claras y realistas
+•
+Criterios de evaluación o rúbrica
+
+===== PAGE BREAK =====
+
+CIERRE
+
+===== PAGE BREAK =====
+
+•
+Realizar un resumen breve de los puntos clave.
+•
+Utilizar dinámicas participativas o herramientas 
+digitales para reflexionar sobre los logros 
+alcanzados.
+•
+Facilitar la metacognición permitiendo que los 
+estudiantes reflexionen sobre lo aprendido.
+•
+Ayudar a los estudiantes a proyectar lo 
+aprendido hacia futuras aplicaciones en 
+contextos académicos y profesionales.
+CIERRE
+
+===== PAGE BREAK =====
+
+01
+Lorem Ipsum is simply dummy text of the printing and 
+typesetting industry. Lorem Ipsum has been the industry's 
+standard dummy.
+REFERENCIAS 
+BIBLIOGRÁFICAS
+02
+03
+04
+05
+Lorem Ipsum is simply dummy text of the printing and 
+typesetting industry. Lorem Ipsum has been the industry's 
+standard dummy.
+Lorem Ipsum is simply dummy text of the printing and 
+typesetting industry. Lorem Ipsum has been the industry's 
+standard dummy.
+Lorem Ipsum is simply dummy text of the printing and 
+typesetting industry. Lorem Ipsum has been the industry's 
+standard dummy.
+Lorem Ipsum is simply dummy text of the printing and 
+typesetting industry. Lorem Ipsum has been the industry's 
+standard dummy.
+
+===== PAGE BREAK =====
+
+GRACIAS
+NOMBRE DEL CURSO
+EP INGENERÍA AMBIENTAL

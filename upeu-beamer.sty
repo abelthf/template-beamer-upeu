@@ -1,0 +1,607 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{upeu-beamer}[2026/02/16 UPEU beamer template]
+
+\RequirePackage{graphicx}
+\RequirePackage{tikz}
+\RequirePackage{etoolbox}
+\RequirePackage{xcolor}
+\RequirePackage{colortbl}
+\RequirePackage{iftex}
+\RequirePackage{geometry}
+
+\usetikzlibrary{calc,positioning,shapes.geometric}
+
+% Brand colors (from the PDF indications)
+\definecolor{UPEUGoldA}{HTML}{FACF70}
+\definecolor{UPEUGoldB}{HTML}{FEC000}
+\definecolor{UPEULightBlue}{HTML}{00A2E4}
+\definecolor{UPEUNightBlue}{HTML}{003567}
+\definecolor{UPEUGreyText}{HTML}{797979}
+
+% Basic beamer look
+\setbeamertemplate{navigation symbols}{}
+
+% Slide size helpers
+% Use bp (= PDF points, 1/72in) to match coordinates extracted from the original PDF.
+% Target widescreen page size: 959.76bp x 540bp (exact 16:9).
+\newcommand{\UPEUSetSlideSize}[2]{%
+  \setlength{\paperwidth}{#1}%
+  \setlength{\paperheight}{#2}%
+  \ifdefined\pdfpagewidth\setlength{\pdfpagewidth}{\paperwidth}\fi%
+  \ifdefined\pdfpageheight\setlength{\pdfpageheight}{\paperheight}\fi%
+  \geometry{paperwidth=#1,paperheight=#2,margin=0bp}%
+}
+
+\newcommand{\UPEUSetSlideSizeWidescreen}{\UPEUSetSlideSize{959.76bp}{540bp}}
+
+% Fonts: prefer system fonts when available (LuaLaTeX/XeLaTeX), fallback safely.
+\ifPDFTeX
+  \PackageWarning{upeu-beamer}{pdfTeX detected. For best results use LuaLaTeX or XeLaTeX (fontspec).}
+  \newcommand{\UPEUSetupFonts}{}
+  \newcommand{\UPEUAvenir}{\sffamily}
+\else
+  \RequirePackage{fontspec}
+  \newcommand{\UPEUSetupFonts}{%
+    \IfFontExistsTF{Montserrat}{\setsansfont{Montserrat}}{\setsansfont{Latin Modern Sans}}%
+    \IfFontExistsTF{Avenir Next LT Pro}{\newfontfamily\UPEUAvenir{Avenir Next LT Pro}}{\newfontfamily\UPEUAvenir{Latin Modern Sans}}%
+  }
+\fi
+
+% Typography & colors
+\setbeamerfont{title}{family=\sffamily,series=\bfseries,size=\fontsize{36}{40}\selectfont}
+\setbeamerfont{frametitle}{family=\sffamily,series=\bfseries,size=\Large}
+\setbeamercolor{frametitle}{fg=UPEUNightBlue}
+\setbeamercolor{normal text}{fg=black,bg=white}
+
+% Frame title template with proper margins
+\setbeamertemplate{frametitle}{%
+  \vspace{0.3cm}%
+  \hspace{0.5cm}%
+  \begin{minipage}{0.85\textwidth}%
+    \usebeamerfont{frametitle}\usebeamercolor[fg]{frametitle}\insertframetitle%
+  \end{minipage}%
+  \vspace{0.2cm}%
+}
+
+\setbeamertemplate{itemize item}{\raise0.15em\hbox{\tikz\fill[UPEULightBlue] (0,0) circle (0.9mm);}}
+\setbeamertemplate{itemize subitem}{\raise0.15em\hbox{\tikz\fill[UPEUGoldB] (0,0) circle (0.7mm);}}
+\setbeamercolor{itemize item}{fg=UPEULightBlue}
+
+% Common background: fondo + subtle geometric accents
+\newcommand{\UPEUBackgroundDefault}{%
+  \setbeamertemplate{background}{%
+    \begin{tikzpicture}[remember picture,overlay]
+      \node[anchor=center,inner sep=0pt] at (current page.center)
+        {\includegraphics[width=\paperwidth,height=\paperheight]{fondo_upeu.png}};
+
+      % Left bar (exact match from PDF: 61.20bp wide, rounded only on right side)
+      \fill[UPEUNightBlue]
+        ([yshift=-12.24bp]current page.north west)
+        [rounded corners=33bp] -- ([xshift=61.20bp,yshift=-12.24bp]current page.north west)
+        -- ([xshift=61.20bp,yshift=12.11bp]current page.south west)
+        [sharp corners] -- ([yshift=12.11bp]current page.south west)
+        -- cycle;
+
+      % Diagonal accent (bottom right)
+      \fill[UPEULightBlue]
+        ([xshift=-4.5cm]current page.south east) --
+        (current page.south east) --
+        ([yshift=2.2cm]current page.south east) -- cycle;
+    \end{tikzpicture}%
+  }%
+}
+
+\newcommand{\UPEUBackgroundBranded}{%
+  \setbeamertemplate{background}{%
+    \begin{tikzpicture}[remember picture,overlay]
+      % Match original PDF background for cover/thanks when available.
+      \IfFileExists{assets/extracted/x21.jpeg}{%
+        \node[anchor=center,inner sep=0pt] at (current page.center)
+          {\includegraphics[width=\paperwidth,height=\paperheight]{assets/extracted/x21.jpeg}};
+      }{%
+        \node[anchor=center,inner sep=0pt] at (current page.center)
+          {\includegraphics[width=\paperwidth,height=\paperheight]{fondo_upeu.png}};
+      }%
+
+      % Left bar (exact match from PDF: 61.20bp wide, rounded only on right side)
+      \fill[UPEUNightBlue]
+        ([yshift=-12.24bp]current page.north west)
+        [rounded corners=33bp] -- ([xshift=61.20bp,yshift=-12.24bp]current page.north west)
+        -- ([xshift=61.20bp,yshift=12.11bp]current page.south west)
+        [sharp corners] -- ([yshift=12.11bp]current page.south west)
+        -- cycle;
+
+      % Diagonal accent (bottom right)
+      \fill[UPEULightBlue]
+        ([xshift=-4.5cm]current page.south east) --
+        (current page.south east) --
+        ([yshift=2.2cm]current page.south east) -- cycle;
+
+      % Logo (top right) — as in PDF (pages 2 & 22)
+      \node[anchor=north west,inner sep=0pt] at ([xshift=748.08bp,yshift=-12.24bp]current page.north west)
+        {\includegraphics[width=180bp,height=60bp,keepaspectratio]{logonuevoupeu-blue.pdf}};
+    \end{tikzpicture}%
+  }%
+}
+
+\newcommand{\UPEUBackgroundNone}{\setbeamertemplate{background}{}}
+\newcommand{\UPEUBackgroundClean}{\setbeamertemplate{background}{}}
+
+% Background branded without diagonal accent (for thanks frame)
+\newcommand{\UPEUBackgroundBrandedNoAccent}{%
+  \setbeamertemplate{background}{%
+    \begin{tikzpicture}[remember picture,overlay]
+      % Match original PDF background for cover/thanks when available.
+      \IfFileExists{assets/extracted/x21.jpeg}{%
+        \node[anchor=center,inner sep=0pt] at (current page.center)
+          {\includegraphics[width=\paperwidth,height=\paperheight]{assets/extracted/x21.jpeg}};
+      }{%
+        \node[anchor=center,inner sep=0pt] at (current page.center)
+          {\includegraphics[width=\paperwidth,height=\paperheight]{fondo_upeu.png}};
+      }%
+
+      % Left bar (exact match from PDF: 61.20bp wide, rounded only on right side)
+      \fill[UPEUNightBlue]
+        ([yshift=-12.24bp]current page.north west)
+        [rounded corners=33bp] -- ([xshift=61.20bp,yshift=-12.24bp]current page.north west)
+        -- ([xshift=61.20bp,yshift=12.11bp]current page.south west)
+        [sharp corners] -- ([yshift=12.11bp]current page.south west)
+        -- cycle;
+
+      % Logo (top right) — as in PDF (pages 2 & 22)
+      \node[anchor=north west,inner sep=0pt] at ([xshift=748.08bp,yshift=-12.24bp]current page.north west)
+        {\includegraphics[width=180bp,height=60bp,keepaspectratio]{logonuevoupeu-blue.pdf}};
+    \end{tikzpicture}%
+  }%
+}
+
+% Global variables for course and school
+\newcommand{\UPEUCourseName}{}
+\newcommand{\UPEUSchoolName}{}
+
+\newcommand{\UPEUBackgroundSection}{%
+  \setbeamertemplate{background}{%
+    \begin{tikzpicture}[remember picture,overlay]
+      \fill[UPEUNightBlue] (current page.north west) rectangle (current page.south east);
+    \end{tikzpicture}%
+  }%
+}
+
+% Place content at PDF-like coordinates (bp) measured from top-left.
+\newcommand{\UPEUPlaceAt}[3]{%
+  \node[anchor=north west,inner sep=0pt] at ([xshift=#1bp,yshift=-#2bp]current page.north west) {#3};%
+}
+
+% Grey bullet helper matching PDF indent (~22.5bp) and width (~447bp from x=82..529)
+\newcommand{\UPEUGreyBullet}[1]{%
+  \noindent
+  \hbox to 22.5bp{\color{UPEUGreyText}\Large\textbullet\hfil}%
+  \parbox[t]{447bp}{#1}\par\vspace{3bp}%
+}
+
+% Frame helpers
+\newcommand{\UPEUSectionFrame}[2][]{%
+  {\UPEUBackgroundSection%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      % Image above text if provided
+      \ifx&#1&%
+        % No image provided
+      \else%
+        \node[anchor=north,inner sep=0pt] at ([xshift=480bp,yshift=-120bp]current page.north west)
+          {\includegraphics[width=260bp,height=130bp,keepaspectratio]{#1}};
+      \fi
+      
+      % Centered title on section frame
+      \node[text width=700bp,align=center,inner sep=0pt] at ([xshift=480bp,yshift=-270bp]current page.north west) 
+        {{\sffamily\bfseries\fontsize{36}{40}\selectfont\color{white}#2}};
+    \end{tikzpicture}
+  \end{frame}}
+}
+
+\newcommand{\UPEUContentFrame}[2]{%
+  {\UPEUBackgroundClean%
+  \begin{frame}
+    \frametitle{#1}
+    \hspace{0.5cm}\begin{minipage}{0.85\textwidth}
+      {\UPEUAvenir\fontsize{18}{22}\selectfont
+        #2
+      }
+    \end{minipage}
+  \end{frame}}
+}
+
+\newcommand{\UPEUPlainFrame}[2]{%
+  {\UPEUBackgroundNone%
+  \begin{frame}
+    \frametitle{#1}
+    #2
+  \end{frame}}
+}
+
+\newcommand{\UPEUSilaboFrame}[2]{%
+  {\UPEUBackgroundClean%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      % Top bar (dark blue) - rounded only bottom corners
+      \fill[UPEUNightBlue] 
+        ([xshift=256bp,yshift=-12bp]current page.north west) -- 
+        ([xshift=704bp,yshift=-12bp]current page.north west) 
+        [rounded corners=25bp] -- 
+        ([xshift=704bp,yshift=-50bp]current page.north west) -- 
+        ([xshift=256bp,yshift=-50bp]current page.north west) 
+        [sharp corners] -- cycle;
+      
+      % Bottom rounded bar (gold) - fully rounded and centered
+      \fill[UPEUGoldB,rounded corners=10bp] 
+        ([xshift=339bp,yshift=-495bp]current page.north west) 
+        rectangle ([xshift=621bp,yshift=-510bp]current page.north west);
+      
+      % Title (centered)
+      \node[text width=600bp,align=center] at ([xshift=480bp,yshift=-110bp]current page.north west)
+        {{\sffamily\bfseries\fontsize{28}{32}\selectfont\color{UPEUNightBlue}#1}};
+      
+      % Content (centered)
+      \node[text width=600bp,align=center] at ([xshift=480bp,yshift=-330bp]current page.north west)
+        {{\UPEUAvenir\fontsize{18}{24}\selectfont\color{black}#2}};
+    \end{tikzpicture}
+  \end{frame}}
+}
+
+\newcommand{\UPEUCoverFrame}[4]{%
+  % Store course name and school for later use
+  \renewcommand{\UPEUCourseName}{#2}%
+  \renewcommand{\UPEUSchoolName}{#1}%
+  {\UPEUBackgroundBranded%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      % Main title texts
+      \UPEUPlaceAt{416.95}{207.30}{{\sffamily\bfseries\fontsize{23.81}{28}\selectfont\color{black}#3}}%
+      \UPEUPlaceAt{206.79}{242.93}{{\UPEUAvenir\bfseries\fontsize{43.99}{48}\selectfont\color{UPEUNightBlue}#2}}%
+      
+      % Yellow bullets (24.48bp squares with rounded corners) and aligned text
+      \node[fill=UPEUGoldB, rounded corners=3bp, minimum size=24.48bp, anchor=west] (bullet1) at ([xshift=116.68bp,yshift=-476.04bp]current page.north west) {};
+      \node[anchor=west, xshift=8bp] at (bullet1.east) {{\UPEUAvenir\bfseries\fontsize{15.86}{19}\selectfont\color{UPEUNightBlue}#1}};
+
+      \node[fill=UPEUGoldB, rounded corners=3bp, minimum size=24.48bp, anchor=west] (bullet2) at ([xshift=607.03bp,yshift=-478.92bp]current page.north west) {};
+      \node[anchor=west, xshift=8bp] at (bullet2.east) {{\UPEUAvenir\bfseries\fontsize{15.86}{19}\selectfont\color{UPEUNightBlue}#4}};
+    \end{tikzpicture}
+  \end{frame}}
+}
+
+\newcommand{\UPEUThanksFrame}{%
+  {\UPEUBackgroundBrandedNoAccent%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      % Coordinates from PDF (page 22)
+      \UPEUPlaceAt{379.39}{202.22}{{\sffamily\bfseries\fontsize{18.02}{22}\selectfont\color{black}\UPEUCourseName}}%
+      \UPEUPlaceAt{352.18}{236.45}{{\sffamily\bfseries\fontsize{54.10}{58}\selectfont\color{UPEUNightBlue}GRACIAS}}%
+      \UPEUPlaceAt{140.05}{460.89}{{\UPEUAvenir\bfseries\fontsize{15.86}{19}\selectfont\color{UPEUNightBlue}\UPEUSchoolName}}%
+    \end{tikzpicture}
+  \end{frame}}
+}
+
+\newcommand{\UPEUTopicWithRightImageFrame}[3]{%
+  {\UPEUBackgroundClean%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      % Right photo panel (from PDF page 13): x≈640.8..959.76, y≈0..540
+      \node[anchor=north west,inner sep=0pt] at ([xshift=640.80bp]current page.north west)
+        {\includegraphics[width=319bp,height=\paperheight]{#3}};
+
+      % Blue decorative panel (thin vertical bar with left corners rounded)
+      \fill[UPEUNightBlue]
+        ([xshift=610bp,yshift=-70bp]current page.north west)
+        [rounded corners=15bp] --
+        ([xshift=610bp,yshift=-475bp]current page.north west)
+        [sharp corners] --
+        ([xshift=640.80bp,yshift=-475bp]current page.north west) --
+        ([xshift=640.80bp,yshift=-70bp]current page.north west)
+        [rounded corners=15bp] --
+        cycle;
+
+      % Title (from PDF page 13): x≈129.40, y≈65.55, size≈36, night blue
+      \UPEUPlaceAt{129.40}{65.55}{{\sffamily\bfseries\fontsize{36}{40}\selectfont\color{UPEUNightBlue}#1}}%
+
+      % Yellow decorative bar under title
+      \fill[UPEUGoldB,rounded corners=5bp] 
+        ([xshift=129bp,yshift=-105bp]current page.north west) 
+        rectangle ([xshift=410bp,yshift=-115bp]current page.north west);
+
+      % Bullets area: approximate x≈59..530, y≈181..; grey italic small
+      \node[anchor=north west,inner sep=0pt,text width=470bp,align=left] at ([xshift=59.64bp,yshift=-181.13bp]current page.north west)
+        {{\itshape\color{UPEUGreyText}\fontsize{13.7}{16.5}\selectfont #2}};
+    \end{tikzpicture}
+  \end{frame}}
+}
+
+% Command for content frame with title and decorative bars (light blue title)
+\newcommand{\UPEUTitledContentFrame}[3][]{%
+  {\UPEUBackgroundClean%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      % Yellow rounded bar (top right corner - vertical bar, bottom left corner rounded, bottom right corner sharp)
+      \fill[UPEUGoldB] 
+        ([xshift=920bp,yshift=100bp]current page.north west) -- 
+        ([xshift=960bp,yshift=100bp]current page.north west) 
+        [sharp corners] -- 
+        ([xshift=960bp,yshift=-200bp]current page.north west) 
+        [rounded corners=50bp] -- 
+        ([xshift=920bp,yshift=-200bp]current page.north west) 
+        [sharp corners] -- cycle;
+      
+      % Bottom bar (dark blue) - rounded only top corners
+      \fill[UPEUNightBlue] 
+        ([xshift=256bp,yshift=-520bp]current page.north west) 
+        [rounded corners=25bp] -- 
+        ([xshift=256bp,yshift=-490bp]current page.north west) -- 
+        ([xshift=704bp,yshift=-490bp]current page.north west) 
+        [sharp corners] -- 
+        ([xshift=704bp,yshift=-520bp]current page.north west) -- cycle;
+      
+      % Image on right side if provided
+      \ifx&#1&%
+        % No image provided
+      \else%
+        \node[anchor=north east,inner sep=0pt] at ([xshift=-55bp,yshift=-90bp]current page.north east)
+          {\includegraphics[width=340bp,height=430bp,keepaspectratio]{#1}};
+      \fi
+      
+      % Title (left aligned) - Light Blue color
+      \node[anchor=north west,inner sep=0pt,text width=520bp,align=left] at ([xshift=80bp,yshift=-87.38pt]current page.north west)
+        {{\sffamily\bfseries\fontsize{36.05}{40}\selectfont\color{UPEULightBlue}#2}};
+      
+      % Content
+      \node[anchor=north west,inner sep=0pt,text width=520bp,align=left] at ([xshift=80bp,yshift=-170pt]current page.north west)
+        {{\UPEUAvenir\fontsize{18.02}{22}\selectfont #3}};
+    \end{tikzpicture}
+  \end{frame}}
+}
+% Content frame with decorative bars (yellow right, blue bottom)
+\newcommand{\UPEUInstructionFrame}[2]{%
+  {\UPEUBackgroundClean%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      % Yellow rounded bar (top right corner - vertical bar, bottom left corner rounded, bottom right corner sharp)
+      \fill[UPEUGoldB] 
+        ([xshift=920bp,yshift=100bp]current page.north west) -- 
+        ([xshift=960bp,yshift=100bp]current page.north west) 
+        [sharp corners] -- 
+        ([xshift=960bp,yshift=-200bp]current page.north west) 
+        [rounded corners=50bp] -- 
+        ([xshift=920bp,yshift=-200bp]current page.north west) 
+        [sharp corners] -- cycle;
+      
+      % Bottom bar (dark blue) - rounded only top corners
+      \fill[UPEUNightBlue] 
+        ([xshift=256bp,yshift=-520bp]current page.north west) 
+        [rounded corners=25bp] -- 
+        ([xshift=256bp,yshift=-490bp]current page.north west) -- 
+        ([xshift=704bp,yshift=-490bp]current page.north west) 
+        [sharp corners] -- 
+        ([xshift=704bp,yshift=-520bp]current page.north west) -- cycle;
+      
+      % Title (centered)
+      \node[text width=700bp,align=center,inner sep=0pt] at ([xshift=480bp,yshift=-110bp]current page.north west)
+        {{\sffamily\bfseries\fontsize{36.05}{40}\selectfont\color{UPEUNightBlue}#1}};
+      
+      % Blue square before content
+      \fill[UPEULightBlue,rounded corners=3bp] ([xshift=116bp,yshift=-165bp]current page.north west) rectangle ++(24bp,24bp);
+      
+      % Content
+      \node[anchor=north west,inner sep=0pt,text width=752pt,align=left] at ([xshift=150bp,yshift=-160pt]current page.north west)
+        {{\UPEUAvenir\fontsize{18.02}{22}\selectfont #2}};
+    \end{tikzpicture}
+  \end{frame}}
+}
+% Command for references frame with numbered list
+\newcommand{\UPEUReferencesFrame}[1]{%
+  {\UPEUBackgroundClean%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      % Top bar (dark blue) - rounded bottom corners
+      \fill[UPEUNightBlue] 
+        ([xshift=256bp,yshift=-12bp]current page.north west) -- 
+        ([xshift=704bp,yshift=-12bp]current page.north west) 
+        [rounded corners=25bp] -- 
+        ([xshift=704bp,yshift=-50bp]current page.north west) -- 
+        ([xshift=256bp,yshift=-50bp]current page.north west) 
+        [sharp corners] -- cycle;
+      
+      % Bottom rounded bar (gold)
+      \fill[UPEUGoldB,rounded corners=10bp] 
+        ([xshift=339bp,yshift=-495bp]current page.north west) 
+        rectangle ([xshift=621bp,yshift=-510bp]current page.north west);
+      
+      % Title (centered top)
+      \node[text width=700bp,align=center,inner sep=0pt] at ([xshift=480bp,yshift=-87.38pt]current page.north west)
+        {{\sffamily\bfseries\fontsize{36.05}{40}\selectfont\color{UPEUNightBlue}REFERENCIAS BIBLIOGRÁFICAS}};
+      
+      % Content (below title, centered)
+      \node[anchor=north,text width=850bp,align=left] at ([xshift=480bp,yshift=-160pt]current page.north west)
+        {{\UPEUAvenir\fontsize{16}{20}\selectfont #1}};
+    \end{tikzpicture}
+  \end{frame}}
+}
+% Activity frame with light blue title
+\newcommand{\UPEUActivityFrame}[2]{%
+  {\UPEUBackgroundClean%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      % Top bar (dark blue) - rounded only bottom corners
+      \fill[UPEUNightBlue] 
+        ([xshift=256bp,yshift=-12bp]current page.north west) -- 
+        ([xshift=704bp,yshift=-12bp]current page.north west) 
+        [rounded corners=25bp] -- 
+        ([xshift=704bp,yshift=-50bp]current page.north west) -- 
+        ([xshift=256bp,yshift=-50bp]current page.north west) 
+        [sharp corners] -- cycle;
+      
+      % Bottom rounded bar (gold)
+      \fill[UPEUGoldB,rounded corners=10bp] 
+        ([xshift=339bp,yshift=-495bp]current page.north west) 
+        rectangle ([xshift=621bp,yshift=-510bp]current page.north west);
+      
+      % Title (centered) - Light Blue color
+      \node[text width=700bp,align=center,inner sep=0pt] at ([xshift=480bp,yshift=-87.38pt]current page.north west)
+        {{\sffamily\bfseries\fontsize{36.05}{40}\selectfont\color{UPEULightBlue}#1}};
+      
+      % Content
+      \node[anchor=north west,inner sep=0pt,text width=752pt,align=left] at ([xshift=118.25pt,yshift=-145pt]current page.north west)
+        {{\UPEUAvenir\fontsize{18.02}{22}\selectfont #2}};
+    \end{tikzpicture}
+  \end{frame}}
+}
+
+% Autonomous activity frame with blue background and white text
+\newcommand{\UPEUAutonomousFrame}[2]{%
+  {\UPEUBackgroundClean%
+  \begin{frame}[plain]
+    \setbeamercolor{itemize item}{fg=white}
+    \setbeamercolor{itemize subitem}{fg=white}
+    \setbeamercolor{itemize subsubitem}{fg=white}
+    \setbeamercolor{normal text}{fg=white}
+    \setbeamercolor{structure}{fg=white}
+    \setbeamertemplate{itemize item}{\color{white}$\bullet$}
+    \setbeamertemplate{itemize subitem}{\color{white}--}
+    \setbeamertemplate{itemize subsubitem}{\color{white}*}
+    \begin{tikzpicture}[remember picture,overlay]
+      % Blue background fill (full page)
+      \fill[UPEUNightBlue] ([xshift=0bp,yshift=0bp]current page.north west) 
+        rectangle ([xshift=960bp,yshift=-540bp]current page.north west);
+      % Title centered white
+      \node[text width=700bp,align=center] at ([xshift=480bp,yshift=-87.38pt]current page.north west)
+        {{\sffamily\bfseries\fontsize{36.05}{40}\selectfont\color{white}#1}};
+      % Yellow square 137bp,-200bp, 24×24bp, 3bp rounded
+      \fill[UPEUGoldB,rounded corners=3bp] ([xshift=137bp,yshift=-200bp]current page.north west) rectangle ++(24bp,24bp);
+    \end{tikzpicture}
+    % Content as real beamer content (not inside tikz node)
+    \vspace*{-195pt}
+    \hspace*{175bp}
+    \begin{minipage}[t]{752pt}
+      \UPEUAvenir\fontsize{18.02}{22}\selectfont
+      \color{white}%
+      \everymath{\color{white}}%
+      \let\olditem\item
+      \renewcommand{\item}{\olditem\color{white}}%
+      \def\labelitemi{\textcolor{white}{$\bullet$}}%
+      \def\labelitemii{\textcolor{white}{--}}%
+      \def\labelitemiii{\textcolor{white}{*}}%
+      #2
+    \end{minipage}
+  \end{frame}}
+}
+
+% Command for reference items (used inside \UPEUReferencesFrame)
+\newcommand{\refitem}[2]{%
+  \item[\textcolor{UPEUNightBlue}{\fontsize{48}{52}\selectfont\bfseries #1}] \raisebox{0.8cm}{\parbox[t]{16cm}{#2}}%
+  \vspace{0.5cm}%
+}
+
+% Command for index frame with numbered items
+\newcommand{\UPEUIndexFrame}[5]{%
+  {\UPEUBackgroundClean%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      % Top bar (dark blue) - rounded only bottom corners
+      \fill[UPEUNightBlue] 
+        ([xshift=256bp,yshift=-12bp]current page.north west) -- 
+        ([xshift=704bp,yshift=-12bp]current page.north west) 
+        [rounded corners=25bp] -- 
+        ([xshift=704bp,yshift=-50bp]current page.north west) -- 
+        ([xshift=256bp,yshift=-50bp]current page.north west) 
+        [sharp corners] -- cycle;
+      
+      % Bottom rounded bar (gold)
+      \fill[UPEUGoldB,rounded corners=10bp] 
+        ([xshift=339bp,yshift=-495bp]current page.north west) 
+        rectangle ([xshift=621bp,yshift=-510bp]current page.north west);
+      
+      % Title
+      \UPEUPlaceAt{413.78}{67.54}{{\sffamily\bfseries\fontsize{36.07}{40}\selectfont\color{UPEUNightBlue}ÍNDICE}}%
+
+      % Number badges
+      \fill[UPEUNightBlue] ([xshift=90.35pt,yshift=-151.80pt]current page.north west) circle (18pt);
+      \fill[UPEUNightBlue] ([xshift=90.35pt,yshift=-219.60pt]current page.north west) circle (18pt);
+      \fill[UPEUNightBlue] ([xshift=90.35pt,yshift=-286.93pt]current page.north west) circle (18pt);
+      \fill[UPEUNightBlue] ([xshift=90.35pt,yshift=-354.27pt]current page.north west) circle (18pt);
+      \fill[UPEUNightBlue] ([xshift=90.35pt,yshift=-421.60pt]current page.north west) circle (18pt);
+
+      % Numbers
+      \node[anchor=center,inner sep=0pt] at ([xshift=90.35pt,yshift=-151.80pt]current page.north west)
+        {{\UPEUAvenir\bfseries\fontsize{28.13}{32}\selectfont\color{white}1}};
+      \node[anchor=center,inner sep=0pt] at ([xshift=90.35pt,yshift=-219.60pt]current page.north west)
+        {{\UPEUAvenir\bfseries\fontsize{28.13}{32}\selectfont\color{white}2}};
+      \node[anchor=center,inner sep=0pt] at ([xshift=90.35pt,yshift=-286.93pt]current page.north west)
+        {{\UPEUAvenir\bfseries\fontsize{28.13}{32}\selectfont\color{white}3}};
+      \node[anchor=center,inner sep=0pt] at ([xshift=90.35pt,yshift=-354.27pt]current page.north west)
+        {{\UPEUAvenir\bfseries\fontsize{28.13}{32}\selectfont\color{white}4}};
+      \node[anchor=center,inner sep=0pt] at ([xshift=90.35pt,yshift=-421.60pt]current page.north west)
+        {{\UPEUAvenir\bfseries\fontsize{28.13}{32}\selectfont\color{white}5}};
+
+      % Item texts
+      \node[anchor=north west,inner sep=0pt,text width=702pt,align=left] at ([xshift=131.61pt,yshift=-126.95pt]current page.north west)
+        {{\UPEUAvenir\fontsize{20.21}{24}\selectfont #1}};
+      \node[anchor=north west,inner sep=0pt,text width=702pt,align=left] at ([xshift=131.61pt,yshift=-194.80pt]current page.north west)
+        {{\UPEUAvenir\fontsize{20.18}{24}\selectfont #2}};
+      \node[anchor=north west,inner sep=0pt,text width=702pt,align=left] at ([xshift=131.61pt,yshift=-262.60pt]current page.north west)
+        {{\UPEUAvenir\fontsize{20.18}{24}\selectfont #3}};
+      \node[anchor=north west,inner sep=0pt,text width=702pt,align=left] at ([xshift=131.61pt,yshift=-330.41pt]current page.north west)
+        {{\UPEUAvenir\fontsize{20.18}{24}\selectfont #4}};
+      \node[anchor=north west,inner sep=0pt,text width=702pt,align=left] at ([xshift=131.61pt,yshift=-398.21pt]current page.north west)
+        {{\UPEUAvenir\fontsize{20.18}{24}\selectfont #5}};
+    \end{tikzpicture}
+  \end{frame}}
+}
+% Meditation/Content with bullets frame pattern
+\newcommand{\UPEUMeditacionFrame}[8]{%
+  {\UPEUBackgroundClean%
+  \begin{frame}[plain]
+    \begin{tikzpicture}[remember picture,overlay]
+      % Top bar (dark blue) - rounded only bottom corners
+      \fill[UPEUNightBlue] 
+        ([xshift=256bp,yshift=-12bp]current page.north west) -- 
+        ([xshift=704bp,yshift=-12bp]current page.north west) 
+        [rounded corners=25bp] -- 
+        ([xshift=704bp,yshift=-50bp]current page.north west) -- 
+        ([xshift=256bp,yshift=-50bp]current page.north west) 
+        [sharp corners] -- cycle;
+      
+      % Bottom rounded bar (gold)
+      \fill[UPEUGoldB,rounded corners=10bp] 
+        ([xshift=339bp,yshift=-495bp]current page.north west) 
+        rectangle ([xshift=621bp,yshift=-510bp]current page.north west);
+      
+      % Title
+      \UPEUPlaceAt{309.77}{87.38}{{\sffamily\bfseries\fontsize{36.05}{40}\selectfont\color{UPEUNightBlue}#1}}%
+
+      % Intro paragraph
+      \node[anchor=north west,inner sep=0pt,text width=720pt,align=left] at ([xshift=118.25pt,yshift=-145pt]current page.north west)
+        {{\UPEUAvenir\fontsize{18.02}{22}\selectfont #2}};
+
+      % Subtitle
+      \node[anchor=north west,inner sep=0pt,text width=720pt] at ([xshift=118.25pt,yshift=-215pt]current page.north west)
+        {{\UPEUAvenir\bfseries\fontsize{18.05}{22}\selectfont #3}};
+
+      % Bullet 1
+      \UPEUPlaceAt{118.25}{255}{{\UPEUAvenir\fontsize{18.02}{22}\selectfont •}}%
+      \node[anchor=north west,inner sep=0pt,text width=695pt] at ([xshift=140.77pt,yshift=-255pt]current page.north west)
+        {{\UPEUAvenir\bfseries\fontsize{18.02}{22}\selectfont #4}};
+
+      % Bullet 2
+      \UPEUPlaceAt{118.25}{295}{{\UPEUAvenir\fontsize{18.02}{22}\selectfont •}}%
+      \node[anchor=north west,inner sep=0pt,text width=695pt] at ([xshift=140.77pt,yshift=-295pt]current page.north west)
+        {{\UPEUAvenir\bfseries\fontsize{18.02}{22}\selectfont #5}};
+
+      % Bullet 3
+      \UPEUPlaceAt{118.25}{335}{{\UPEUAvenir\fontsize{18.02}{22}\selectfont •}}%
+      \node[anchor=north west,inner sep=0pt,text width=695pt] at ([xshift=140.77pt,yshift=-335pt]current page.north west)
+        {{\UPEUAvenir\bfseries\fontsize{18.02}{22}\selectfont #6}};
+
+      % Footer text (bold label + continuation)
+      \UPEUPlaceAt{118.25}{390}{{\UPEUAvenir\bfseries\fontsize{18.02}{22}\selectfont #7}}%
+      \node[anchor=north west,inner sep=0pt,text width=530pt] at ([xshift=305.53pt,yshift=-390pt]current page.north west)
+        {{\UPEUAvenir\fontsize{18.02}{22}\selectfont #8}};
+    \end{tikzpicture}
+  \end{frame}}
+}

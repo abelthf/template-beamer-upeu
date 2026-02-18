@@ -1,0 +1,6 @@
+p02 cover: MAE=18.621
+p03 section_presentacion: MAE=3.253
+p05 indice: MAE=51.569
+p07 meditacion_contenido: MAE=45.624
+p13 explica_contenido: MAE=93.012
+p22 gracias: MAE=17.465
