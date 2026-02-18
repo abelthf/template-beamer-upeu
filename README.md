@@ -1,14 +1,14 @@
-# Plantilla PPT 2026 - UPEU
+# Plantilla Slides 2026 - UPeU - No oficial
 
-Plantilla de presentaciones en LaTeX Beamer para sesiones académicas de la UPEU.
+Plantilla de presentaciones en LaTeX Beamer para sesiones académicas de la UPeU.
 
 ## 📋 Descripción
 
-Esta plantilla proporciona un framework completo para crear presentaciones académicas profesionales utilizando LaTeX Beamer con un estilo personalizado de la UPEU. Incluye múltiples tipos de diapositivas predefinidas para diferentes secciones de una sesión de clase.
+Esta plantilla proporciona un framework completo para crear presentaciones académicas profesionales utilizando LaTeX Beamer con un estilo personalizado de la UPeU. Incluye múltiples tipos de diapositivas predefinidas para diferentes secciones de una sesión de clase.
 
 ## 🎨 Características
 
-- **Diseño personalizado UPEU**: Estilos, colores y tipografías institucionales
+- **Diseño personalizado UPeU**: Estilos, colores y tipografías institucionales
 - **Múltiples tipos de diapositivas**:
   - Portada
   - Secciones temáticas
@@ -157,7 +157,7 @@ pdflatex main.tex
 Edita las siguientes líneas en `main.tex`:
 
 ```latex
-\title{Plantilla PPT 2026}
+\title{Plantilla Slides 2026}
 \author{Nombre del Docente}
 \date{Fecha}
 ```
