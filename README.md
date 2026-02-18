@@ -27,7 +27,23 @@ Esta plantilla proporciona un framework completo para crear presentaciones acad�
 - **Gestión de bibliografía**: Integración con BibLaTeX
 - **Scripts de utilidad**: Herramientas Python para extraer contenido de PDFs
 
-## 📦 Requisitos
+## �️ Galería de Ejemplos
+
+A continuación se muestran algunas diapositivas de ejemplo de la plantilla:
+
+### Portada
+![Slide 1 - Portada](docs/screenshots/slide-01.png)
+
+### Tabla de Contenido
+![Slide 13 - Tabla](docs/screenshots/slide-13.png)
+
+### Bloques de Información
+![Slide 16 - Bloques](docs/screenshots/slide-16.png)
+
+### Gráficos y Visualizaciones
+![Slide 19 - Gráfico](docs/screenshots/slide-19.png)
+
+## �📦 Requisitos
 
 ### LaTeX
 - **Motor recomendado**: LuaLaTeX (o XeLaTeX)
